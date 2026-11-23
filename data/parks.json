@@ -1,0 +1,8322 @@
+[
+  {
+    "name": "新勝兒童遊樂場",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "松德公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "合樂公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "東明公園",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "富台公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "永春崗公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "理想公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬福兒童遊樂場",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "黎雙公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "聯成兒童遊樂場",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "東坡兒童遊樂場",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "明水公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中研公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "福山公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "象山公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "花博公園美術園區",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "興亞公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "林森公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 3
+    }
+  },
+  {
+    "name": "華山公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "華山公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "華山公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "建成公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 5
+    }
+  },
+  {
+    "name": "玉泉公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中安公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "集英公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "雙城公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "永靜公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "聚葉公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "新興公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "新祿公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "永盛公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "民享公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "民權公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "民權公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "民權公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "民權公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "三民富民生態公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "民生公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "蔣渭水紀念公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "塔城公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "塔城公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "朝陽公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "歸綏公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大稻埕公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "忠和公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "國順公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "景化公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "樹德公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "大龍公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大龍公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "至聖公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "迪化公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大同公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "蘭州公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "德鄰公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "德鄰公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "德鄰公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "朱厝崙公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "建興公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "進安公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "遼寧公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "復華公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "朱昌公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "朱昌公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "興安公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中吉公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "中原公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬華266綠地",
+    "district": "萬華",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "松江公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "伊通公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "正守公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "農安公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "新喜公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "新壽公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "錦州公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "下埤公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "龍江公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "江寧公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "錦北公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "松錦二公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "德惠公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "四平公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "一江公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "仁德公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中山428公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中山429公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "永直公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "敬業公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "直安公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "永安公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大直公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大直公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "培英公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "永安公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中山430公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "力行3號公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "榮星花園公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "民有一號公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "民有二號公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "民有三號公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "富錦一號公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "富錦三號公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "富錦二號公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "新中公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "撫遠公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "新東公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "延壽二號公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "慶城公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中華公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "長壽公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "西松公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "西松公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "寶清公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "鵬程公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "吉祥公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "美仁一號公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "敦中公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "八德公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "敦化公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "吉仁公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "復源公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "復盛公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "園(信義)16",
+    "district": "園(信義)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "泉源公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "忠義綠地",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "立農公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 1,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 3
+    }
+  },
+  {
+    "name": "福德綠地",
+    "district": "士林",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "美崙公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 3
+    }
+  },
+  {
+    "name": "中央公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "桃源公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "稻香公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "豐年公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "文化(一.二)公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "復興公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "復興公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中庸一公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "長安綠地",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "丹鳳公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "丹鳳公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "磺港公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "東和公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "蘭興一號綠地",
+    "district": "士林",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "榮華公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "致遠綠地",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "磺溪綠地",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "磺溪綠地",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "振華公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "榮光公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "吉利公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "同德綠地",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "清江(一)公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "哈密公園",
+    "district": "大同",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "豐年公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "知行公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "北投二公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "復興公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "婦聯公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "週美綠地",
+    "district": "內湖",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "週美綠地",
+    "district": "內湖",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "週美綠地",
+    "district": "內湖",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "吉林公園",
+    "district": "中山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "石牌公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 3
+    }
+  },
+  {
+    "name": "榮華公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "崇仰公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "桃源公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "七虎公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "明德綠地",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "泉源公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "承仙綠地",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "大豐公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "櫻花崗綠地",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "榮富公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "振興公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "文化3號公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "新興公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "奇岩一號公園",
+    "district": "北投",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "天母公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "天和公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "芝山公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "芝山公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "社子公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "海光公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "海光公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "前港公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 1,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "蘭興公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "蘭興公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "忠誠公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "名山公園",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "天福二號綠地",
+    "district": "士林",
+    "managementUnit": "陽明所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "志成公園",
+    "district": "士林",
+    "managementUnit": "園藝所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "華聲公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "社正公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "福中公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "承德公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "厚生廣場",
+    "district": "信義",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "後港公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "磺溪綠地",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "厚生廣場",
+    "district": "信義",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "松隆綠地",
+    "district": "信義",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "社正公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "福順公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "福志公園",
+    "district": "士林",
+    "managementUnit": "園藝所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "松隆綠地",
+    "district": "信義",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "合成8號綠園",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "成德綠地",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "向陽綠地",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "新陽綠地",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "港富廣場",
+    "district": "內湖",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "二二八和平公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "文德1號綠地",
+    "district": "內湖",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "紫陽綠地",
+    "district": "內湖",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "紫陽綠地",
+    "district": "內湖",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "康樂綠地",
+    "district": "內湖",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "週美綠地",
+    "district": "內湖",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "至誠公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原陽明所)",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "南深綠地",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "天壽公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原園工隊)",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "東新公園",
+    "district": "南港",
+    "managementUnit": "南港所(原園工隊)",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "松光綠地",
+    "district": "信義",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "螢橋公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "九如綠地",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 4
+    }
+  },
+  {
+    "name": "連雲公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "九如綠地",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "九如綠地",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "木榮公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "木榮公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "四分綠地",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 2,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "木榮公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "永昌公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "北投3(廣)",
+    "district": "北投",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大同250綠地",
+    "district": "大同",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "衛理兒童遊樂場",
+    "district": "士林",
+    "managementUnit": "園藝所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "衛理兒童遊樂場",
+    "district": "士林",
+    "managementUnit": "園藝所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "衛理兒童遊樂場",
+    "district": "士林",
+    "managementUnit": "園藝所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大同251公園",
+    "district": "大同",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "四分綠地",
+    "district": "南港",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "敦煌2綠地",
+    "district": "大同",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "齊東公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "齊東公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "齊東公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "軍功綠地",
+    "district": "文山(木柵)",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 3
+    }
+  },
+  {
+    "name": "軍功綠地",
+    "district": "文山(木柵)",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "軍功綠地",
+    "district": "文山(木柵)",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "北投3(廣)",
+    "district": "北投",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "軍功綠地",
+    "district": "文山(木柵)",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "木柵50綠地",
+    "district": "文山(木柵)",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 3,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "港墘公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "港都公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "港華6號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "港華1號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "西安公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "九華公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "下灣公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "前山一公園",
+    "district": "北投",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "行善公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "新明公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "美善公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中央藝文公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "松基公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "舊宗2號公園",
+    "district": "松山",
+    "managementUnit": "圓山所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "瑞陽公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "文德2號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "福壽公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "仙樹公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "西康公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "洲子2號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "金瑞公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "碧山公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "碧山公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "煙波庭公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "湖山6號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "明美公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "湖山6號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "北投88綠地",
+    "district": "北投",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬美(原野運動)公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 2,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "保儀公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "湖元公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "湖興公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "上灣公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "石潭公園綠地",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "石潭公園綠地",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "湖興公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "湖聖公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "麗湖公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "安泰公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "潭美綠地",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "東湖1號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "潭美綠地",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "東湖1號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "安湖3號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "東湖4號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "樂康公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "五分公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "安康公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "安康公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "康寧公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "下灣公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "下灣公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "下灣公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "木新公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "瑞陽公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "文德3號公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "碧湖公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "樂活公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "成功公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "成功公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "清白公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "潭美綠地",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "西湖公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "大港墘公園",
+    "district": "內湖",
+    "managementUnit": "花卉中心",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 3
+    }
+  },
+  {
+    "name": "萬芳9號公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "萬芳10號公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "椰城公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "坡內坑公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "萬芳11號公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "信愛公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "翠山公園",
+    "district": "士林",
+    "managementUnit": "園藝所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "新新公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "景華公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "萬慶公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "萬慶公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "萬慶公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "景美運動公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "興隆公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "興隆公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 4
+    }
+  },
+  {
+    "name": "木柵公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "木柵公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "木柵公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "木柵公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "木南公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "新榮公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "恆光公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "忠順公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "樟樹公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "樟興公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "樟新公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "清溪綠地",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "水景公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "萬壽一號公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "久康公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "萬有1號公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬有2號公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "景仁公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "景福公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬和3號公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬和2號公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "光輝公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "光明公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬芳4號公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "興家公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "興旺公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "福興公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "興豐公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "景豐公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬盛公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬年2號公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "萬年2號公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "景行公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "景行公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "景行公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "興福公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "仙岩公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "試院公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "華興公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "樟林公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "萬芳14號公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬芳12號公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "萬芳6號公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "博嘉公園",
+    "district": "文山(木柵)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "三犁公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 4
+    }
+  },
+  {
+    "name": "百福公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "玉成公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 4
+    }
+  },
+  {
+    "name": "眷村文化公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "南興公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "松友公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "重陽公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "富生1號公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "三張里公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "永吉公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 3
+    }
+  },
+  {
+    "name": "富生2號公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "興華公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "興南公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "林口公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "虎林公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "革新公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "雅祥公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "黎富公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "永春公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "南港公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 5
+    }
+  },
+  {
+    "name": "吳興公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中全公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "春光公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "泰和公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "五分埔公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "新富公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中興公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "黎忠公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "港後公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "安強公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "福德公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "三興公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "合成公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "景平公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "六福公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "舊莊公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "福祥公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "五常公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "天福綠地",
+    "district": "士林",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "天壽公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原園工隊)",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "天壽公園",
+    "district": "士林",
+    "managementUnit": "園藝所(原園工隊)",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "士林4(廣)",
+    "district": "士林",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 3
+    }
+  },
+  {
+    "name": "東園公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大安森林公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 2,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "錦德公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "綠堤公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "孝德公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "老松公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "長順公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "西園公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "保德公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "糖廍文化園區公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "金華公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "永康公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "金山公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 2
+    }
+  },
+  {
+    "name": "金杭公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "錦安公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "師大公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "辛亥1公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "泰順公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大學公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "瑞安公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "附中公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "文盛公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "景聯廣場",
+    "district": "信義",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大安410公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大安410公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "龍陣1號公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "居安公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "牯嶺公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "牯嶺公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "南昌公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "文光公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "忠孝公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中央藝文公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中央藝文公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中央藝文公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "中央藝文公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "華西公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "松德公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "東陽公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "三重世貿公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 3
+    }
+  },
+  {
+    "name": "三重世貿公園",
+    "district": "南港",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "萬慶公園",
+    "district": "文山(景美)",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "和平青草園公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "和平青草園公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "青年公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "和平青草園公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "敦仁公園",
+    "district": "大安",
+    "managementUnit": "園工隊",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "長沙公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "柳鄉公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "華江8號公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 2,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "糖廍文化園區公園",
+    "district": "萬華",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "中央藝文公園",
+    "district": "中正",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 1,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "瑠公圳公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "龍陣2號公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "龍圖公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "新龍公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "龍生公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "安祥公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "和安公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "仁慈公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "東豐公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "仁愛公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "敦安公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "敦安公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "光信綠地",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "四維公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "安東公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "和平公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "敦親公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "群賢公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "全安公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "法治公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "臨江公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "通化公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "虎嘯公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "嘉興公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "黎孝公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "延吉公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "瑠公公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "溫州公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "誠安公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "民榮公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "寧馨公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "民輝公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "大安公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "瑠公公園",
+    "district": "大安",
+    "managementUnit": "青年所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "富生公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 0
+    }
+  },
+  {
+    "name": "四育公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 1,
+      "slide": 0,
+      "swing": 0,
+      "seesaw": 0,
+      "rocking": 0,
+      "climbing": 0,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  },
+  {
+    "name": "景勤1號公園",
+    "district": "信義",
+    "managementUnit": "南港所",
+    "equipment": {
+      "combination": 0,
+      "slide": 1,
+      "swing": 1,
+      "seesaw": 0,
+      "rocking": 1,
+      "climbing": 1,
+      "sandbox": 0,
+      "swingingRope": 0,
+      "other": 1
+    }
+  }
+]
