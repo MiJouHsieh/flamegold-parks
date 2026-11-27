@@ -19,15 +19,21 @@ export type Park = {
   name: string;
   district: string;
   managementUnit: string;
-  equipment: {
-    combination: number;
-    slide: number;
-    swing: number;
-    seesaw: number;
-    rocking: number;
-    climbing: number;
-    sandbox: number;
-    swingingRope: number;
-    other: number;
-  };
+  equipment: Equipment;
+  coordinates: {
+    x: number;
+    y: number;
+  } | null;
+};
+
+export type Equipment = {
+	combination: number;
+	slide: number;
+	swing: number;
+	seesaw: number;
+	rocking: number;
+	climbing: number;
+	sandbox: number;
+	swingingRope: number;
+	other: number;
 };

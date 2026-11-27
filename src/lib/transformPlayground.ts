@@ -16,5 +16,12 @@ export function transformPlayground(raw: RawPlayground): Park {
       swingingRope: Number(raw.擺盪船索數量),
       other: Number(raw.其他數量),
     },
+    coordinates:
+      raw.X坐標 !== "" && raw.Y坐標 !== ""
+        ? {
+            x: Number(raw.X坐標),
+            y: Number(raw.Y坐標),
+          }
+        : null,
   };
 }
