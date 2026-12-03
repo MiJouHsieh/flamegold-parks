@@ -4,7 +4,8 @@ import { useState } from "react";
 
 import { getAvailableEquipment } from "@/src/lib/getAvailableEquipment";
 import type { Park } from "@/src/types/park";
-import { IoSearch, IoClose } from "react-icons/io5";
+import { IoSearch, IoClose, IoArrowForward } from "react-icons/io5";
+import Link from "next/link";
 
 import {
 	InputGroup,
@@ -186,11 +187,10 @@ function PaginationSection({
 	totalPages,
 	onPageChange,
 }: PaginationSectionProps) {
+	const visiblePages = getVisiblePages(currentPage, totalPages);
 
-  const visiblePages = getVisiblePages(currentPage, totalPages);
+	if (totalPages <= 1) return null;
 
-  if (totalPages <= 1) return null;
-  
 	return (
 		<Pagination className="py-4">
 			<PaginationContent>
@@ -263,19 +263,25 @@ export function ParkCard({ park }: ParkCardProps) {
 	const availableEquipment = getAvailableEquipment(park.equipment);
 
 	return (
-		<Card className="hover:bg-border/40 hover:cursor-pointer">
-			<CardHeader>
-				<CardTitle>{park.name}</CardTitle>
-				<CardDescription>{park.district}區</CardDescription>
-			</CardHeader>
-			<CardContent className="flex flex-wrap gap-2">
-				{/* 設施 */}
-				{availableEquipment.map((item) => (
-					<Badge key={item.name} variant="secondary">
-						{item.name} × {item.count}
-					</Badge>
-				))}
-			</CardContent>
+		<Card className="hover:bg-accent/50 group/item hover:cursor-pointer">
+			<Link href={`/parks/${park.id}`}>
+				<CardHeader>
+					<CardTitle>{park.name}</CardTitle>
+					<CardDescription>{park.district}區</CardDescription>
+				</CardHeader>
+				<CardContent className="flex flex-wrap gap-2">
+					{/* 設施 */}
+					{availableEquipment.map((item) => (
+						<Badge key={item.name} variant="secondary">
+							{item.name} × {item.count}
+						</Badge>
+					))}
+				</CardContent>
+				<p className="text-foreground/70 visible mt-4 mr-5 flex place-items-end items-center justify-self-end text-end md:invisible md:group-hover/item:visible">
+					查看詳細資訊
+					<IoArrowForward className="transition-transform duration-200 group-hover/item:translate-x-1" />
+				</p>
+			</Link>
 		</Card>
 	);
 }
@@ -298,14 +304,14 @@ export default function ParkList({ parks }: { parks: Park[] }) {
 	const itemsPerPage = 9;
 
 	//計算頁數 當頁資料
-	const totalPages = Math.ceil(filteredParks.length/itemsPerPage);
+	const totalPages = Math.ceil(filteredParks.length / itemsPerPage);
 	const startIndex = (currentPage - 1) * itemsPerPage;
 	const currentParks = filteredParks.slice(
 		startIndex,
 		startIndex + itemsPerPage,
-  );
-  
-  function handleResetFilters() {
+	);
+
+	function handleResetFilters() {
 		setSearchQuery("");
 		setSelectedDistrict("全部行政區");
 		setCurrentPage(1);
@@ -333,7 +339,7 @@ export default function ParkList({ parks }: { parks: Park[] }) {
 					/>
 				</div>
 			</div>
-			<div className="-mx-1 h-105 overflow-y-auto p-1">
+			<div className="bg-accent-foreground/5 scrollbar-thumb-secondary -mx-1 h-120 overflow-y-auto rounded-xl p-1 md:h-[50%]">
 				{filteredParks.length === 0 ? (
 					<div className="flex h-full flex-col items-center justify-center gap-2 p-4 text-center">
 						<p className="text-lg font-medium">找不到符合條件的公園</p>
@@ -349,7 +355,7 @@ export default function ParkList({ parks }: { parks: Park[] }) {
 						</Button>
 					</div>
 				) : (
-					<div className="grid grid-cols-1 content-start gap-4 sm:grid-cols-2 lg:min-h-95 lg:grid-cols-3">
+					<div className="grid grid-cols-1 content-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
 						{currentParks.map((park) => {
 							return (
 								<ParkCard
