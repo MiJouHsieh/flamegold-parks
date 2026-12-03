@@ -16,14 +16,15 @@ export type RawPlayground = {
 };
 
 export type Park = {
-  name: string;
-  district: string;
-  managementUnit: string;
-  equipment: Equipment;
-  coordinates: {
-    x: number;
-    y: number;
-  } | null;
+	id: string;
+	name: string;
+	district: string;
+	managementUnit: string;
+	equipment: Equipment;
+	coordinates: {
+		x: number;
+		y: number;
+	} | null;
 };
 
 export type Equipment = {

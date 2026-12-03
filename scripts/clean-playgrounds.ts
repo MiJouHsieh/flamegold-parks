@@ -1,6 +1,8 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { transformPlayground } from "../src/lib/transformPlayground";
-import type { RawPlayground } from "../src/types/park";
+import type { RawPlayground, Park } from "../src/types/park";
+// 雜湊 將一段資料轉換成固定長度的識別字串。相同的輸入會得到相同的輸出。
+import { createHash } from "node:crypto";
 
 const countFields = [
   "組合遊具數量",
@@ -44,6 +46,17 @@ function isRawPlayground(item: unknown): item is RawPlayground {
   return hasValidBasicInfo && hasValidCoordinates && hasValidEquipment(data);
 }
 
+//建立 generateParkId()
+function generateParkId(park: RawPlayground): string {
+	const key = [park.公園名稱, park.行政區, park.X坐標, park.Y坐標]
+		.map((value) => value.trim())
+		.join("|");
+
+	const hash = createHash("sha256").update(key).digest("hex").slice(0, 12);
+
+	return `park-${hash}`;
+}
+
 //讀取與驗證 JSON
 const fileContent = readFileSync("data/raw/playgrounds.json", "utf-8");
 const rawData: unknown = JSON.parse(fileContent);
@@ -74,8 +87,18 @@ const uniquePlaygrounds = rawPlaygrounds.filter((park) => {
   return true;
 });
 
-//轉換
-const parks = uniquePlaygrounds.map(transformPlayground);
+//轉換並加入 ID
+const parks: Park[] = uniquePlaygrounds.map((park) => ({
+	...transformPlayground(park),
+	id: generateParkId(park),
+}));
+
+//輸出前 驗證 ID 是否重複
+const ids = new Set(parks.map((park) => park.id));
+
+if (ids.size !== parks.length) {
+	throw new Error("公園 ID 有重複");
+}
 
 //輸出
 const jsonContent = JSON.stringify(parks, null, 2);
