@@ -62,9 +62,15 @@
   --tracking-wide: calc(var(--tracking-normal) + 0.025em);
   --tracking-wider: calc(var(--tracking-normal) + 0.05em);
   --tracking-widest: calc(var(--tracking-normal) + 0.1em);
+
+  --spacing-edge: max(
+		clamp(24px, 3vw, 96px),
+		calc((100vw - var(--container-max)) / 2)
+	);
 }
 
 :root {
+  --container-max: 1640px;
   --background: oklch(0.9817 0.0257 92.3887);
   --foreground: oklch(0.3192 0.0102 216.7919);
   --card: oklch(1.0000 0 0);
