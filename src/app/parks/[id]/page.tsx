@@ -61,6 +61,11 @@ export default async function ParkDetailPage({ params }: ParkDetailProps) {
 				{/* map */}
 			</div>
 			<ParkMap />
+			<div>
+				需要市府協助檢修？ 可撥打 1999，或前往
+				<Link href="https://1999.gov.taipei/Front/main">臺北市陳情系統</Link>
+				反映設施問題。
+			</div>
 		</main>
 	);
 }
