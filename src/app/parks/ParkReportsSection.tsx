@@ -57,7 +57,9 @@ export default function ParkReportsSection({
 							<div className="flex justify-between">
 								<CardTitle className="flex place-items-start items-center gap-2 justify-self-start text-base">
 									<LuTriangleAlert />
-									{report.equipment.join("、")} - 民眾回報
+									{report.equipment.length > 0 &&
+										`${report.equipment.join("、")}－`}
+									民眾回報
 								</CardTitle>
 
 								<CollapsibleTrigger
