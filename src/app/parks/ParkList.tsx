@@ -343,6 +343,9 @@ export default function ParkList({ parks }: { parks: Park[] }) {
 					/>
 				</div>
 			</div>
+			<p className="text-secondary-foreground pl-4 text-base font-bold">
+				共 {filteredParks.length} 座公園
+			</p>
 			<div className="bg-accent-foreground/5 scrollbar-thumb-secondary -mx-1 h-120 overflow-y-auto rounded-xl p-1 md:h-[50%]">
 				{filteredParks.length === 0 ? (
 					<div className="flex h-full flex-col items-center justify-center gap-2 p-4 text-center">
