@@ -174,12 +174,3 @@ const jsonContent = JSON.stringify(parks, null, 2);
 writeFileSync("data/parks.json", jsonContent, "utf-8");
 
 console.log(`成功輸出 ${parks.length} 筆公園資料`);
-
-console.log("民權公園的來源筆數", parkGroups.get("松山|民權公園")?.length);
-console.log(
-	"民權公園的卡片筆數",
-	parks.filter(
-		(p) =>
-			normalizeDistrict(p.district) === "松山" && p.name.trim() === "民權公園",
-	).length,
-);
