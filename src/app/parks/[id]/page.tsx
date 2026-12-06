@@ -25,8 +25,8 @@ export default async function ParkDetailPage({ params }: ParkDetailProps) {
 	const availableEquipment = getAvailableEquipment(park.equipment);
 
 	return (
-		<main className="text-accent-foreground mx-auto flex h-full min-h-dvh w-full flex-col items-center justify-start gap-4 lg:w-[80%]">
-			<div className="border-secondary flex h-full w-full flex-col gap-4 border-2 p-6 md:p-8">
+		<main className="text-accent-foreground mx-auto flex h-full min-h-dvh w-full flex-col items-center justify-start gap-4 p-6 lg:w-[80%]">
+			<div className="border-secondary flex h-full w-full flex-col gap-4 border-2 p-0 md:p-8">
 				<Link
 					href="/parks"
 					className="flex min-w-auto items-center justify-self-start rounded-sm p-1 text-green-900"
@@ -36,7 +36,10 @@ export default async function ParkDetailPage({ params }: ParkDetailProps) {
 				</Link>
 
 				<h1 className="text-4xl">{park.name}</h1>
-				<h3 className="text-xl">{park.district}區</h3>
+				<h3 className="text-base">{park.district}區</h3>
+				<h4 className="text-xl">
+					{park.location?.trim() || "目前沒有地址資料"}
+				</h4>
 				<hr />
 
 				{/* 設施 */}
@@ -61,10 +64,33 @@ export default async function ParkDetailPage({ params }: ParkDetailProps) {
 				{/* map */}
 			</div>
 			<ParkMap />
-			<div>
-				需要市府協助檢修？ 可撥打 1999，或前往
-				<Link href="https://1999.gov.taipei/Front/main">臺北市陳情系統</Link>
-				反映設施問題。
+			<div className="bg-secondary-foreground/10 flex flex-col gap-4 rounded-sm p-4 text-base">
+				<p>
+					若需要市府協助報修，請撥打{" "}
+					<a
+						href="tel:1999"
+						className="font-semibold text-[#14665c] underline underline-offset-4"
+					>
+						1999
+					</a>{" "}
+					或前往
+					<Link
+						href="https://1999.gov.taipei/Front/main"
+						className="font-semibold text-[#14665c] underline underline-offset-4"
+					>
+						臺北市陳情系統
+					</Link>
+					反應設施問題。
+				</p>
+				<p>
+					遊具資料來源：
+					<Link
+						href="https://data.taipei/dataset/detail?id=68afe2b1-fe17-45a7-a9c9-d8b4919b32c0"
+						className="font-semibold text-[#14665c] underline underline-offset-4"
+					>
+						臺北市政府工務局公園路燈工程管理處
+					</Link>
+				</p>
 			</div>
 		</main>
 	);
