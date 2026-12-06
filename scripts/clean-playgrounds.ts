@@ -5,53 +5,49 @@ import type { RawPlayground, Park } from "../src/types/park";
 import { createHash } from "node:crypto";
 
 const countFields = [
-  "組合遊具數量",
-  "磨石滑梯數量",
-  "鞦韆數量",
-  "翹翹板數量",
-  "搖搖樂數量",
-  "攀爬組數量",
-  "戲沙坑數量",
-  "擺盪船索數量",
-  "其他數量",
+	"組合遊具數量",
+	"磨石滑梯數量",
+	"鞦韆數量",
+	"翹翹板數量",
+	"搖搖樂數量",
+	"攀爬組數量",
+	"戲沙坑數量",
+	"擺盪船索數量",
+	"其他數量",
 ] as const;
 
 function isValidCount(value: unknown): boolean {
-  return (
-    typeof value === "string" &&
-    value.trim() !== "" &&
-    Number.isInteger(Number(value)) &&
-    Number(value) >= 0
-  );
+	return (
+		typeof value === "string" &&
+		value.trim() !== "" &&
+		Number.isInteger(Number(value)) &&
+		Number(value) >= 0
+	);
 }
 
 function hasValidEquipment(item: Record<string, unknown>): boolean {
-  return countFields.every((field) => isValidCount(item[field]));
+	return countFields.every((field) => isValidCount(item[field]));
 }
 
 function isRawPlayground(item: unknown): item is RawPlayground {
-  if (typeof item !== "object" || item === null || Array.isArray(item)) {
-    return false;
-  }
-  const data = item as Record<string, unknown>;
+	if (typeof item !== "object" || item === null || Array.isArray(item)) {
+		return false;
+	}
+	const data = item as Record<string, unknown>;
 
-  const hasValidBasicInfo =
-    typeof data.公園名稱 === "string" &&
-    typeof data.行政區 === "string" &&
-    typeof data.管理單位 === "string";
+	const hasValidBasicInfo =
+		typeof data.公園名稱 === "string" &&
+		typeof data.行政區 === "string" &&
+		typeof data.管理單位 === "string";
 
-  const hasValidCoordinates =
-    typeof data.X坐標 === "string" && typeof data.Y坐標 === "string";
+	const hasValidCoordinates =
+		typeof data.X坐標 === "string" && typeof data.Y坐標 === "string";
 
-  return hasValidBasicInfo && hasValidCoordinates && hasValidEquipment(data);
+	return hasValidBasicInfo && hasValidCoordinates && hasValidEquipment(data);
 }
 
 //建立 generateParkId()
-function generateParkId(park: RawPlayground): string {
-	const key = [park.公園名稱, park.行政區, park.X坐標, park.Y坐標]
-		.map((value) => value.trim())
-		.join("|");
-
+function generateParkId(key: string): string {
 	const hash = createHash("sha256").update(key).digest("hex").slice(0, 12);
 
 	return `park-${hash}`;
@@ -62,14 +58,14 @@ const fileContent = readFileSync("data/raw/playgrounds.json", "utf-8");
 const rawData: unknown = JSON.parse(fileContent);
 
 if (!Array.isArray(rawData)) {
-  throw new Error("原始資料不是陣列");
+	throw new Error("原始資料不是陣列");
 }
 
 //找出驗證失敗的資料
 const invalidParks = rawData.filter((item) => !isRawPlayground(item));
 
 if (invalidParks.length > 0) {
-  throw new Error("部分公園資料驗證失敗");
+	throw new Error("部分公園資料驗證失敗");
 }
 
 //去重
@@ -77,21 +73,94 @@ const rawPlaygrounds = rawData.filter(isRawPlayground);
 const seen = new Set<string>();
 
 const uniquePlaygrounds = rawPlaygrounds.filter((park) => {
-  const key = JSON.stringify(park);
+	const key = JSON.stringify(park);
 
-  if (seen.has(key)) {
-    return false;
-  }
+	if (seen.has(key)) {
+		return false;
+	}
 
-  seen.add(key);
-  return true;
+	seen.add(key);
+	return true;
 });
 
+//讀取第二份 JSON
+const basicFile = readFileSync("data/raw/park-basic.json", "utf-8");
+const basicData: unknown = JSON.parse(basicFile);
+if (!Array.isArray(basicData)) {
+	throw new Error("公園基本資料不是陣列");
+}
+
+type RawParkBasic = {
+	pm_name: string;
+	pm_regions: string;
+	pm_location?: string | null;
+};
+
+function isRawParkBasic(item: unknown): item is RawParkBasic {
+	if (typeof item !== "object" || item === null) return false;
+
+	const row = item as Record<string, unknown>;
+	return (
+		typeof row.pm_name === "string" &&
+		typeof row.pm_regions === "string" &&
+		(row.pm_location == null || typeof row.pm_location === "string")
+	);
+}
+
+//在 map 前，定義怎麼找位置
+const basicParks = basicData.filter(isRawParkBasic);
+const normalizeDistrict = (value: string) => value.trim().replace(/區$/, "");
+
+// 左邊是遊戲場資料的「行政區|名稱」，右邊是基本資料裡的名稱
+const nameAliases = new Map([["南港|新勝兒童遊樂場", "新勝公園"]]);
+
+function findLocation(park: RawPlayground): string | null {
+	const district = normalizeDistrict(park.行政區);
+	const name = park.公園名稱.trim();
+	const lookupName = nameAliases.get(`${district}|${name}`) ?? name;
+
+	const matches = basicParks.filter(
+		(row) =>
+			normalizeDistrict(row.pm_regions) === district &&
+			row.pm_name.trim() === lookupName,
+	);
+
+	if (matches.length !== 1) return null;
+	return matches[0].pm_location?.trim() || null;
+}
+
+// 依「行政區|公園名稱」分組
+const parkGroups = new Map<string, RawPlayground[]>();
+
+for (const row of uniquePlaygrounds) {
+	const key = `${normalizeDistrict(row.行政區)}|${row.公園名稱.trim()}`;
+	const group = parkGroups.get(key);
+
+	if (group) {
+		group.push(row);
+	} else {
+		parkGroups.set(key, [row]);
+	}
+}
+
 //轉換並加入 ID
-const parks: Park[] = uniquePlaygrounds.map((park) => ({
-	...transformPlayground(park),
-	id: generateParkId(park),
-}));
+// 每一組輸出一座公園，保留各筆紀錄的座標與設施
+const parks = Array.from(parkGroups, ([key, rows]) => {
+	const firstRow = rows[0];
+	const records = rows.map((row) => transformPlayground(row));
+
+	return {
+		...records[0],
+		id: generateParkId(key),
+		location: findLocation(firstRow),
+		sourceRecords: records.map(({ coordinates, equipment }) => ({
+			coordinates,
+			equipment,
+		})),
+	} satisfies Park & {
+		sourceRecords: Pick<Park, "coordinates" | "equipment">[];
+	};
+});
 
 //輸出前 驗證 ID 是否重複
 const ids = new Set(parks.map((park) => park.id));
@@ -105,3 +174,12 @@ const jsonContent = JSON.stringify(parks, null, 2);
 writeFileSync("data/parks.json", jsonContent, "utf-8");
 
 console.log(`成功輸出 ${parks.length} 筆公園資料`);
+
+console.log("民權公園的來源筆數", parkGroups.get("松山|民權公園")?.length);
+console.log(
+	"民權公園的卡片筆數",
+	parks.filter(
+		(p) =>
+			normalizeDistrict(p.district) === "松山" && p.name.trim() === "民權公園",
+	).length,
+);

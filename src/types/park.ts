@@ -25,6 +25,7 @@ export type Park = {
 		x: number;
 		y: number;
 	} | null;
+	location: string | null;
 };
 
 export type Equipment = {
