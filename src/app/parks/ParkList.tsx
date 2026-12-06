@@ -266,10 +266,14 @@ export function ParkCard({ park }: ParkCardProps) {
 		<Card className="hover:bg-accent/50 group/item hover:cursor-pointer">
 			<Link href={`/parks/${park.id}`}>
 				<CardHeader>
-					<CardTitle>{park.name}</CardTitle>
-					<CardDescription>{park.district}區</CardDescription>
+					<CardTitle>
+						{park.name}
+					</CardTitle>
+					<CardDescription>
+						{park.district}區<p>{park.location}</p>
+					</CardDescription>
 				</CardHeader>
-				<CardContent className="flex flex-wrap gap-2">
+				<CardContent className="mt-2 flex flex-wrap gap-2">
 					{/* 設施 */}
 					{availableEquipment.map((item) => (
 						<Badge key={item.name} variant="secondary">
