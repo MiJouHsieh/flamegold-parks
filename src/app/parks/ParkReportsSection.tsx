@@ -47,6 +47,9 @@ export default function ParkReportsSection({
 	return (
 		<>
 			<h3 className="text-xl">設施異常回報</h3>
+			{reports.length === 0 && (
+				<p className="text-muted-foreground text-base">目前沒有回報資料</p>
+			)}
 			{reports.map((report) => (
 				<Collapsible
 					key={report.id}
@@ -101,12 +104,13 @@ export default function ParkReportsSection({
 			))}
 
 			<hr />
-
-			<ReportDialog
-				park={park}
-				availableEquipment={availableEquipment}
-				onAddReport={handleAddReport}
-			/>
+			<div className="flex justify-center">
+				<ReportDialog
+					park={park}
+					availableEquipment={availableEquipment}
+					onAddReport={handleAddReport}
+				/>
+			</div>
 		</>
 	);
 }
