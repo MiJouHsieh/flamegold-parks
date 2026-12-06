@@ -15,6 +15,10 @@ type ParkDetailProps = {
 	params: Promise<{ id: string }>;
 };
 
+export function generateStaticParams() {
+	return parks.map((park) => ({ id: park.id }));
+}
+
 export default async function ParkDetailPage({ params }: ParkDetailProps) {
 	const { id } = await params;
 	const park = parks.find((parkItem) => parkItem.id === id);
