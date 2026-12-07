@@ -20,6 +20,10 @@
     },
     "id": "park-e12c99c26cf3",
     "location": "昆陽街152巷33號",
+    "mapPosition": {
+      "lat": 25.048849106,
+      "lng": 121.59316254
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -61,6 +65,10 @@
     },
     "id": "park-22626bdb01b2",
     "location": "信義區松德路180巷8之1號對面",
+    "mapPosition": {
+      "lat": 25.036020279,
+      "lng": 121.57328796
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -119,6 +127,10 @@
     },
     "id": "park-8627258677a1",
     "location": "玉成街(原南隆鐵工廠)",
+    "mapPosition": {
+      "lat": 25.048500061,
+      "lng": 121.58188629
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -160,6 +172,10 @@
     },
     "id": "park-6b0252d043d3",
     "location": "南港路二段86巷9弄",
+    "mapPosition": {
+      "lat": 25.054800034,
+      "lng": 121.6036377
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -201,6 +217,10 @@
     },
     "id": "park-952522623db0",
     "location": "松信路,虎林街120巷交叉口",
+    "mapPosition": {
+      "lat": 25.042070389,
+      "lng": 121.57224274
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -242,6 +262,10 @@
     },
     "id": "park-1557df5d8fc5",
     "location": "信義區松山路656巷2號旁",
+    "mapPosition": {
+      "lat": 25.031709671,
+      "lng": 121.57759094
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -283,6 +307,10 @@
     },
     "id": "park-a41ea1905742",
     "location": "舊莊街一段145巷6弄28號交通資訊:公車舊莊國小站步行約3分鐘",
+    "mapPosition": {
+      "lat": 25.039869308,
+      "lng": 121.62158966
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -324,6 +352,7 @@
     },
     "id": "park-b8382a7cce07",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -365,6 +394,10 @@
     },
     "id": "park-6a7d1c69c346",
     "location": "吳興街284巷22弄(北醫南側)",
+    "mapPosition": {
+      "lat": 25.024980545,
+      "lng": 121.56346893
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -406,6 +439,7 @@
     },
     "id": "park-972ccfd8c532",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -447,6 +481,7 @@
     },
     "id": "park-38e96dc335d4",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -488,6 +523,10 @@
     },
     "id": "park-c7cf09739ea5",
     "location": "北安路538巷1弄1號前",
+    "mapPosition": {
+      "lat": 25.078819275,
+      "lng": 121.54805756
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -529,6 +568,10 @@
     },
     "id": "park-66fe4b4ee807",
     "location": "南港區研究路2段12巷58弄",
+    "mapPosition": {
+      "lat": 25.046890259,
+      "lng": 121.61305237
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -570,6 +613,10 @@
     },
     "id": "park-410952f63a2e",
     "location": "研究院路二段61巷1弄16號交通資訊：公車中研院站步行約3分鐘",
+    "mapPosition": {
+      "lat": 25.044700623,
+      "lng": 121.61785126
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -611,6 +658,10 @@
     },
     "id": "park-5d267260ca26",
     "location": "信義區信義路5段150巷",
+    "mapPosition": {
+      "lat": 25.030410767,
+      "lng": 121.57009125
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -652,6 +703,10 @@
     },
     "id": "park-937d9abcdd2d",
     "location": "中山北路以東，民族東路以北 (原民族公園)",
+    "mapPosition": {
+      "lat": 25.07060051,
+      "lng": 121.5239563
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -693,6 +748,10 @@
     },
     "id": "park-040224df7572",
     "location": "長安東路二段36巷內",
+    "mapPosition": {
+      "lat": 25.047380447,
+      "lng": 121.53160095
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -734,6 +793,10 @@
     },
     "id": "park-10eb79ca56d3",
     "location": "南京東路一段、林森北路右側",
+    "mapPosition": {
+      "lat": 25.052339554,
+      "lng": 121.52587128
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -775,6 +838,10 @@
     },
     "id": "park-be9c82549306",
     "location": "市民大道二段上",
+    "mapPosition": {
+      "lat": 25.047745,
+      "lng": 121.525861
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -850,6 +917,10 @@
     },
     "id": "park-3ca1fb2d409a",
     "location": "承德路二段35號旁",
+    "mapPosition": {
+      "lat": 25.0540905,
+      "lng": 121.51822662
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -891,6 +962,10 @@
     },
     "id": "park-5ec8c37ca0e0",
     "location": "西寧北路28號",
+    "mapPosition": {
+      "lat": 25.049930573,
+      "lng": 121.50765228
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -932,6 +1007,10 @@
     },
     "id": "park-2358aee71cba",
     "location": "中山北路2段65巷2弄內",
+    "mapPosition": {
+      "lat": 25.056489944,
+      "lng": 121.52398682
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -973,6 +1052,10 @@
     },
     "id": "park-9be220df4c71",
     "location": "中山北路三段36巷14弄",
+    "mapPosition": {
+      "lat": 25.065402,
+      "lng": 121.521344
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1014,6 +1097,10 @@
     },
     "id": "park-9091ff71581e",
     "location": "雙城街40,46及37,43巷口",
+    "mapPosition": {
+      "lat": 25.067310333,
+      "lng": 121.52401733
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1055,6 +1142,10 @@
     },
     "id": "park-86e079e74779",
     "location": "中山北路二段128巷內",
+    "mapPosition": {
+      "lat": 25.061559677,
+      "lng": 121.52178192
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1096,6 +1187,10 @@
     },
     "id": "park-8b195f1e46fa",
     "location": "新生北路二段與錦州街交口(錦州橋下)",
+    "mapPosition": {
+      "lat": 25.060496,
+      "lng": 121.527236
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1137,6 +1232,10 @@
     },
     "id": "park-d496f2eb8d10",
     "location": "中山北路二段137巷內",
+    "mapPosition": {
+      "lat": 25.061519623,
+      "lng": 121.52465057
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1178,6 +1277,10 @@
     },
     "id": "park-2c80c8ffc6df",
     "location": "新生北路3段87巷內",
+    "mapPosition": {
+      "lat": 25.067159653,
+      "lng": 121.52964783
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1219,6 +1322,10 @@
     },
     "id": "park-69f40f356044",
     "location": "中山北路2段93巷26,40號間",
+    "mapPosition": {
+      "lat": 25.059030533,
+      "lng": 121.52480316
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1260,6 +1367,10 @@
     },
     "id": "park-f07ea4c2ce9c",
     "location": "民生西路45巷9弄內",
+    "mapPosition": {
+      "lat": 25.059230804,
+      "lng": 121.52111053
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1301,6 +1412,7 @@
     },
     "id": "park-e183691af172",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -1393,6 +1505,7 @@
     },
     "id": "park-5d0480a1d6f9",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -1434,6 +1547,10 @@
     },
     "id": "park-039872fa0e3b",
     "location": "民生東路五段36巷4弄與8弄間",
+    "mapPosition": {
+      "lat": 25.057479858,
+      "lng": 121.55809784
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1475,6 +1592,10 @@
     },
     "id": "park-3b11b0c89696",
     "location": "錦西街51號對面",
+    "mapPosition": {
+      "lat": 25.059709549,
+      "lng": 121.51677704
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1516,6 +1637,10 @@
     },
     "id": "park-d4db8862ea57",
     "location": "塔城街7號旁",
+    "mapPosition": {
+      "lat": 25.050720215,
+      "lng": 121.51080322
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1574,6 +1699,10 @@
     },
     "id": "park-577a5d7bef16",
     "location": "重慶北路2段70巷旁",
+    "mapPosition": {
+      "lat": 25.05595,
+      "lng": 121.51313
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1615,6 +1744,7 @@
     },
     "id": "park-7e35f6e89230",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -1656,6 +1786,10 @@
     },
     "id": "park-5dde81c33209",
     "location": "歸綏街241號隔壁",
+    "mapPosition": {
+      "lat": 25.058660507,
+      "lng": 121.51036835
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1697,6 +1831,10 @@
     },
     "id": "park-078f41477a31",
     "location": "歸綏街250巷",
+    "mapPosition": {
+      "lat": 25.057880402,
+      "lng": 121.50861359
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1738,6 +1876,10 @@
     },
     "id": "park-81be721da5ec",
     "location": "大同區昌吉街131巷西側",
+    "mapPosition": {
+      "lat": 25.066222,
+      "lng": 121.510025
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1779,6 +1921,10 @@
     },
     "id": "park-0e7b5847b2e0",
     "location": "伊寧街9巷",
+    "mapPosition": {
+      "lat": 25.065359116,
+      "lng": 121.51274109
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1820,6 +1966,7 @@
     },
     "id": "park-d50e718b6779",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -1861,6 +2008,10 @@
     },
     "id": "park-1664748e2208",
     "location": "大龍街244號旁",
+    "mapPosition": {
+      "lat": 25.070240021,
+      "lng": 121.51557922
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1919,6 +2070,10 @@
     },
     "id": "park-b600dd11d32c",
     "location": "承德路三段210號",
+    "mapPosition": {
+      "lat": 25.07118988,
+      "lng": 121.51769257
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -1960,6 +2115,10 @@
     },
     "id": "park-359357318fc7",
     "location": "迪化街二段243巷",
+    "mapPosition": {
+      "lat": 25.071109772,
+      "lng": 121.51200867
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2001,6 +2160,10 @@
     },
     "id": "park-632545cde68a",
     "location": "延平北路三段99巷",
+    "mapPosition": {
+      "lat": 25.067979813,
+      "lng": 121.51200104
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2042,6 +2205,10 @@
     },
     "id": "park-da70a354ca79",
     "location": "蘭州街89巷",
+    "mapPosition": {
+      "lat": 25.063959122,
+      "lng": 121.51538086
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2083,6 +2250,7 @@
     },
     "id": "park-b1e43784b1f7",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -2158,6 +2326,10 @@
     },
     "id": "park-849e101fbb1e",
     "location": "龍江路21巷內",
+    "mapPosition": {
+      "lat": 25.047550201,
+      "lng": 121.5410614
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2199,6 +2371,10 @@
     },
     "id": "park-6a700f26fcd0",
     "location": "八德路二段167巷內",
+    "mapPosition": {
+      "lat": 25.047149658,
+      "lng": 121.53817749
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2240,6 +2416,10 @@
     },
     "id": "park-4f2ff899c722",
     "location": "八德路二段146巷內",
+    "mapPosition": {
+      "lat": 25.045869827,
+      "lng": 121.53746796
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2281,6 +2461,10 @@
     },
     "id": "park-03ad88acd35a",
     "location": "遼寧街185巷口",
+    "mapPosition": {
+      "lat": 25.053600311,
+      "lng": 121.54231262
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2322,6 +2506,10 @@
     },
     "id": "park-0fd563deb69c",
     "location": "龍江路114巷內",
+    "mapPosition": {
+      "lat": 25.053129196,
+      "lng": 121.53968048
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2363,6 +2551,10 @@
     },
     "id": "park-9ad395c6cd3c",
     "location": "合江街58巷口",
+    "mapPosition": {
+      "lat": 25.055459976,
+      "lng": 121.53881836
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2421,6 +2613,10 @@
     },
     "id": "park-2952a93fe707",
     "location": "遼寧街170巷",
+    "mapPosition": {
+      "lat": 25.055679321,
+      "lng": 121.54177856
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2462,6 +2658,10 @@
     },
     "id": "park-c70cecd03d1f",
     "location": "松江路170巷內",
+    "mapPosition": {
+      "lat": 25.056360245,
+      "lng": 121.53183746
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2503,6 +2703,10 @@
     },
     "id": "park-0f2a65536498",
     "location": "吉林路144巷與中原街交口處",
+    "mapPosition": {
+      "lat": 25.055810928,
+      "lng": 121.52858734
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2544,6 +2748,7 @@
     },
     "id": "park-ce09a7c52058",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -2585,6 +2790,10 @@
     },
     "id": "park-660feb2cab87",
     "location": "松江路90巷",
+    "mapPosition": {
+      "lat": 25.050369263,
+      "lng": 121.53246307
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2626,6 +2835,10 @@
     },
     "id": "park-453c381f2b35",
     "location": "松江路85巷內",
+    "mapPosition": {
+      "lat": 25.050159454,
+      "lng": 121.53476715
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2667,6 +2880,10 @@
     },
     "id": "park-4c7824ed315c",
     "location": "長安東路一段56巷",
+    "mapPosition": {
+      "lat": 25.048051,
+      "lng": 121.528745
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2708,6 +2925,10 @@
     },
     "id": "park-f7c894d97651",
     "location": "農安街227巷3弄底",
+    "mapPosition": {
+      "lat": 25.065280914,
+      "lng": 121.53526306
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2749,6 +2970,10 @@
     },
     "id": "park-2e4fa7b1e955",
     "location": "吉林路393巷內",
+    "mapPosition": {
+      "lat": 25.065429688,
+      "lng": 121.53218842
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2790,6 +3015,10 @@
     },
     "id": "park-c02c62e02add",
     "location": "吉林路301號對面",
+    "mapPosition": {
+      "lat": 25.063310623,
+      "lng": 121.52992249
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2831,6 +3060,10 @@
     },
     "id": "park-b336b61dc73d",
     "location": "錦州街138號對面",
+    "mapPosition": {
+      "lat": 25.060619354,
+      "lng": 121.52931976
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2872,6 +3105,10 @@
     },
     "id": "park-ec5e626ef4eb",
     "location": "民族東路512巷內",
+    "mapPosition": {
+      "lat": 25.06701088,
+      "lng": 121.5422821
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2913,6 +3150,10 @@
     },
     "id": "park-a145bfe1d77e",
     "location": "龍江路271巷",
+    "mapPosition": {
+      "lat": 25.059820175,
+      "lng": 121.54216003
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2954,6 +3195,10 @@
     },
     "id": "park-dee88e51e207",
     "location": "龍江路286巷",
+    "mapPosition": {
+      "lat": 25.061229706,
+      "lng": 121.53941345
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -2995,6 +3240,10 @@
     },
     "id": "park-783ab5b31948",
     "location": "錦州街275號旁",
+    "mapPosition": {
+      "lat": 25.060489655,
+      "lng": 121.53582764
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3036,6 +3285,7 @@
     },
     "id": "park-ce85b192dddd",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -3077,6 +3327,10 @@
     },
     "id": "park-9a1714c4e702",
     "location": "吉林路461巷內",
+    "mapPosition": {
+      "lat": 25.067489624,
+      "lng": 121.53156281
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3118,6 +3372,10 @@
     },
     "id": "park-32698f51ff77",
     "location": "松江路123巷內",
+    "mapPosition": {
+      "lat": 25.053230286,
+      "lng": 121.53450775
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3159,6 +3417,10 @@
     },
     "id": "park-3b1674640197",
     "location": "一江街31號對面",
+    "mapPosition": {
+      "lat": 25.053279877,
+      "lng": 121.53125763
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3200,6 +3462,10 @@
     },
     "id": "park-e22bc03e2146",
     "location": "吉林路108巷吉林國小附近",
+    "mapPosition": {
+      "lat": 25.053180695,
+      "lng": 121.52908325
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3241,6 +3507,7 @@
     },
     "id": "park-ee392654b94f",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -3282,6 +3549,7 @@
     },
     "id": "park-0891bdf3aeae",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -3323,6 +3591,10 @@
     },
     "id": "park-b4d1ddf23c5a",
     "location": "北安路608巷14弄1號",
+    "mapPosition": {
+      "lat": 25.08147049,
+      "lng": 121.55052948
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3364,6 +3636,10 @@
     },
     "id": "park-2670d3193399",
     "location": "北安路821巷4弄",
+    "mapPosition": {
+      "lat": 25.085728,
+      "lng": 121.556045
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3405,6 +3681,10 @@
     },
     "id": "park-b11fc889faea",
     "location": "北安路573巷內",
+    "mapPosition": {
+      "lat": 25.081199646,
+      "lng": 121.54785156
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3446,6 +3726,10 @@
     },
     "id": "park-f5f52662ff9c",
     "location": "北安路518巷14弄內",
+    "mapPosition": {
+      "lat": 25.079120636,
+      "lng": 121.54521179
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3504,6 +3788,10 @@
     },
     "id": "park-9021ab69cbed",
     "location": "北安路621巷30號邊",
+    "mapPosition": {
+      "lat": 25.082710266,
+      "lng": 121.54727936
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3562,6 +3850,10 @@
     },
     "id": "park-1c2b30b3caeb",
     "location": "北安路501巷實踐大學前",
+    "mapPosition": {
+      "lat": 25.082269669,
+      "lng": 121.54498291
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3603,6 +3895,7 @@
     },
     "id": "park-6d0044ad6f78",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -3644,6 +3937,7 @@
     },
     "id": "park-c1c51f4ca3fd",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -3685,6 +3979,10 @@
     },
     "id": "park-3a3e7b3a3fd3",
     "location": "榮星花園舊址，民權東路建國北路",
+    "mapPosition": {
+      "lat": 25.062650681,
+      "lng": 121.54049683
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3726,6 +4024,10 @@
     },
     "id": "park-afa9d3afe847",
     "location": "敦化北路244巷31號前",
+    "mapPosition": {
+      "lat": 25.060770035,
+      "lng": 121.54740143
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3767,6 +4069,10 @@
     },
     "id": "park-f5d3a9208429",
     "location": "民生東路三段113巷14號前",
+    "mapPosition": {
+      "lat": 25.059640884,
+      "lng": 121.54631805
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3808,6 +4114,10 @@
     },
     "id": "park-360edd40b434",
     "location": "民生東路三段127巷14號前",
+    "mapPosition": {
+      "lat": 25.058620453,
+      "lng": 121.54762268
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3849,6 +4159,10 @@
     },
     "id": "park-8db9cdcce3a3",
     "location": "民生東路五段69巷2弄旁",
+    "mapPosition": {
+      "lat": 25.058889389,
+      "lng": 121.55902863
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3890,6 +4204,10 @@
     },
     "id": "park-95849253ac46",
     "location": "民生東路5段69巷4弄11號旁、富錦街374號",
+    "mapPosition": {
+      "lat": 25.060239792,
+      "lng": 121.55889893
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3931,6 +4249,10 @@
     },
     "id": "park-f1317d14a147",
     "location": "民生東路5段69巷2弄27號旁",
+    "mapPosition": {
+      "lat": 25.059610367,
+      "lng": 121.55962372
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -3972,6 +4294,10 @@
     },
     "id": "park-ec29866ce8b5",
     "location": "新中街、富錦街口",
+    "mapPosition": {
+      "lat": 25.060520172,
+      "lng": 121.56086731
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4013,6 +4339,10 @@
     },
     "id": "park-e38a416e6a2e",
     "location": "撫遠街367巷至389巷底",
+    "mapPosition": {
+      "lat": 25.06444931,
+      "lng": 121.56694794
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4054,6 +4384,10 @@
     },
     "id": "park-5aba61894f07",
     "location": "民生東路五段、撫遠街口",
+    "mapPosition": {
+      "lat": 25.058799744,
+      "lng": 121.568367
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4095,6 +4429,10 @@
     },
     "id": "park-c9a8c3d177b7",
     "location": "民生東路四段56巷3弄20號前",
+    "mapPosition": {
+      "lat": 25.057350159,
+      "lng": 121.55275726
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4136,6 +4474,7 @@
     },
     "id": "park-8bd86c6be9d7",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -4177,6 +4516,10 @@
     },
     "id": "park-f5aa4e6b310a",
     "location": "健康路15巷口",
+    "mapPosition": {
+      "lat": 25.053527,
+      "lng": 121.552484
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4218,6 +4561,10 @@
     },
     "id": "park-2c99dbb4c37d",
     "location": "健康路174號旁",
+    "mapPosition": {
+      "lat": 25.053369522,
+      "lng": 121.55892181
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4259,6 +4606,10 @@
     },
     "id": "park-09a39f3dde41",
     "location": "三民路、健康路口",
+    "mapPosition": {
+      "lat": 25.053689957,
+      "lng": 121.56413269
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4317,6 +4668,10 @@
     },
     "id": "park-5d87231f3cdf",
     "location": "寶清街85號對面",
+    "mapPosition": {
+      "lat": 25.052120209,
+      "lng": 121.56764221
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4358,6 +4713,10 @@
     },
     "id": "park-4c8b4f3b043e",
     "location": "健康路325巷6弄底",
+    "mapPosition": {
+      "lat": 25.055519104,
+      "lng": 121.56867218
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4399,6 +4758,10 @@
     },
     "id": "park-596e67ad587a",
     "location": "八德路四段245巷52弄至56弄間",
+    "mapPosition": {
+      "lat": 25.050533295,
+      "lng": 121.56404877
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4440,6 +4803,10 @@
     },
     "id": "park-466e01db4181",
     "location": "南京東路四段52巷14號前",
+    "mapPosition": {
+      "lat": 25.050149918,
+      "lng": 121.55345917
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4481,6 +4848,10 @@
     },
     "id": "park-77b39f659523",
     "location": "敦化北路4巷31號邊",
+    "mapPosition": {
+      "lat": 25.049900055,
+      "lng": 121.54589081
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4522,6 +4893,10 @@
     },
     "id": "park-e5543ca6eef8",
     "location": "八德路二段366巷21之1號前",
+    "mapPosition": {
+      "lat": 25.046930313,
+      "lng": 121.5457077
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4563,6 +4938,10 @@
     },
     "id": "park-a29304885696",
     "location": "八德路三段12巷52弄2之1號邊",
+    "mapPosition": {
+      "lat": 25.046409607,
+      "lng": 121.5504837
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4604,6 +4983,10 @@
     },
     "id": "park-d52f2e6eb749",
     "location": "八德路3段、延吉街口",
+    "mapPosition": {
+      "lat": 25.047809601,
+      "lng": 121.55348206
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4645,6 +5028,10 @@
     },
     "id": "park-c82b171d4330",
     "location": "光復南路22巷至32巷間",
+    "mapPosition": {
+      "lat": 25.046489716,
+      "lng": 121.55448151
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4686,6 +5073,10 @@
     },
     "id": "park-d426a89364d8",
     "location": "市民大道五段99號、八德路四段106巷",
+    "mapPosition": {
+      "lat": 25.04747963,
+      "lng": 121.56147003
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4727,6 +5118,7 @@
     },
     "id": "park-619f61219b9c",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -4768,6 +5160,7 @@
     },
     "id": "park-b61baec07a74",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -4826,6 +5219,7 @@
     },
     "id": "park-e3c6217fbed6",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -4867,6 +5261,10 @@
     },
     "id": "park-f6c27cc8492b",
     "location": "承德路七段378號",
+    "mapPosition": {
+      "lat": 25.118789673,
+      "lng": 121.50350952
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4908,6 +5306,7 @@
     },
     "id": "park-c448da60ad79",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -4949,6 +5348,10 @@
     },
     "id": "park-feecee0c2900",
     "location": "臺北市士林區美崙街152巷",
+    "mapPosition": {
+      "lat": 25.097379684,
+      "lng": 121.51721954
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -4990,6 +5393,7 @@
     },
     "id": "park-a1e625a16327",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -5031,6 +5435,10 @@
     },
     "id": "park-2aeb45c3b97c",
     "location": "中央北路三段148巷底",
+    "mapPosition": {
+      "lat": 25.138069153,
+      "lng": 121.48275757
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5089,6 +5497,10 @@
     },
     "id": "park-daa85adb238e",
     "location": "位於北投區稻香里新興路72號對面",
+    "mapPosition": {
+      "lat": 25.140949249,
+      "lng": 121.4885788
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5130,6 +5542,10 @@
     },
     "id": "park-5a2333a2714c",
     "location": "位於北投區豐年里中央北路大業路口",
+    "mapPosition": {
+      "lat": 25.136009216,
+      "lng": 121.49665833
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5188,6 +5604,7 @@
     },
     "id": "park-899026ab7491",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -5229,6 +5646,10 @@
     },
     "id": "park-5733551747ac",
     "location": "北投中和街200號",
+    "mapPosition": {
+      "lat": 25.139690399,
+      "lng": 121.50322723
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5304,6 +5725,7 @@
     },
     "id": "park-f4e0a5c805c5",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -5345,6 +5767,7 @@
     },
     "id": "park-333f7a4738e9",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -5386,6 +5809,10 @@
     },
     "id": "park-3c47918e1be3",
     "location": "公館路255巷19弄旁",
+    "mapPosition": {
+      "lat": 25.126480103,
+      "lng": 121.5109787
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5444,6 +5871,10 @@
     },
     "id": "park-9749b40b311a",
     "location": "磺港路大興街交口",
+    "mapPosition": {
+      "lat": 25.130512,
+      "lng": 121.50446
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5485,6 +5916,10 @@
     },
     "id": "park-ce3ec655d863",
     "location": "臺北市士林區中山北路7段114巷旁",
+    "mapPosition": {
+      "lat": 25.1226002,
+      "lng": 121.5336861
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5526,6 +5961,7 @@
     },
     "id": "park-d08aaf7bf711",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -5567,6 +6003,10 @@
     },
     "id": "park-28af6ca819eb",
     "location": "明德路150巷3弄",
+    "mapPosition": {
+      "lat": 25.110549927,
+      "lng": 121.52198792
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5625,6 +6065,7 @@
     },
     "id": "park-5ac64ce1ec8c",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -5666,6 +6107,7 @@
     },
     "id": "park-774e3ff8bace",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -5741,6 +6183,10 @@
     },
     "id": "park-22d6fad4ad49",
     "location": "位於北投區振華里振華街24號對面",
+    "mapPosition": {
+      "lat": 25.115169525,
+      "lng": 121.51885223
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5782,6 +6228,10 @@
     },
     "id": "park-cc883649dd4c",
     "location": "位於北投區榮光里石牌路1段石牌國中對面",
+    "mapPosition": {
+      "lat": 25.11472,
+      "lng": 121.51429
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5823,6 +6273,10 @@
     },
     "id": "park-f42bd20fc110",
     "location": "位於北投區立農里吉利街179號旁",
+    "mapPosition": {
+      "lat": 25.119010925,
+      "lng": 121.50836945
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5864,6 +6318,7 @@
     },
     "id": "park-33f5c4bc39c0",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -5905,6 +6360,7 @@
     },
     "id": "park-4b9abc433a91",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -5946,6 +6402,10 @@
     },
     "id": "park-431a711d96e1",
     "location": "哈密街59巷",
+    "mapPosition": {
+      "lat": 25.0748460039,
+      "lng": 121.5155940145
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -5987,6 +6447,10 @@
     },
     "id": "park-207f045d9439",
     "location": "位於北投區關渡里知行路225巷",
+    "mapPosition": {
+      "lat": 25.119729996,
+      "lng": 121.46665192
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6028,6 +6492,7 @@
     },
     "id": "park-3b3684279c3c",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -6069,6 +6534,10 @@
     },
     "id": "park-5c8a6f8bbd89",
     "location": "延壽街330巷20弄",
+    "mapPosition": {
+      "lat": 25.054689407,
+      "lng": 121.55973053
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6110,6 +6579,10 @@
     },
     "id": "park-c39c8b16e9a5",
     "location": "臺北市內湖區新明路298巷以西至基隆河堤防",
+    "mapPosition": {
+      "lat": 25.056400299,
+      "lng": 121.58190155
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6202,6 +6675,10 @@
     },
     "id": "park-6788b0d11d16",
     "location": "吉林路14巷內",
+    "mapPosition": {
+      "lat": 25.050825119,
+      "lng": 121.52893066
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6243,6 +6720,10 @@
     },
     "id": "park-e7e720ae0e94",
     "location": "石牌路一段39巷內",
+    "mapPosition": {
+      "lat": 25.116359711,
+      "lng": 121.51036072
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6284,6 +6765,10 @@
     },
     "id": "park-f759e9080789",
     "location": "崇仰一路、公館路225巷底",
+    "mapPosition": {
+      "lat": 25.12609,
+      "lng": 121.51106
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6325,6 +6810,10 @@
     },
     "id": "park-0da5f71674a9",
     "location": "育仁路108號（薇閣小學旁）",
+    "mapPosition": {
+      "lat": 25.136165,
+      "lng": 121.50155
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6366,6 +6855,7 @@
     },
     "id": "park-41497d08632d",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -6407,6 +6897,10 @@
     },
     "id": "park-34eb0bdb0550",
     "location": "承德路7段.公館路交會東北側",
+    "mapPosition": {
+      "lat": 25.119680405,
+      "lng": 121.50263214
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6448,6 +6942,10 @@
     },
     "id": "park-518061efd6db",
     "location": "公館路13號旁",
+    "mapPosition": {
+      "lat": 25.131940842,
+      "lng": 121.50373077
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6489,6 +6987,7 @@
     },
     "id": "park-42ddb1335981",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -6530,6 +7029,10 @@
     },
     "id": "park-4c6b2086fcc5",
     "location": "榮華三路及磺溪旁(過天母橋)",
+    "mapPosition": {
+      "lat": 25.114229202,
+      "lng": 121.52472687
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6571,6 +7074,10 @@
     },
     "id": "park-c2546f20755c",
     "location": "天母西路與磺溪交叉口",
+    "mapPosition": {
+      "lat": 25.117461,
+      "lng": 121.522978
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6612,6 +7119,10 @@
     },
     "id": "park-bd73340cfc1b",
     "location": "中央北路二段68巷進入(42巷11弄旁)",
+    "mapPosition": {
+      "lat": 25.137699127,
+      "lng": 121.49471283
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6653,6 +7164,10 @@
     },
     "id": "park-8d66e572f4cc",
     "location": "新興路145號旁(六期重劃)",
+    "mapPosition": {
+      "lat": 25.13934,
+      "lng": 121.48703
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6694,6 +7209,7 @@
     },
     "id": "park-7ae59cbd0a85",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -6735,6 +7251,10 @@
     },
     "id": "park-805151e34398",
     "location": "臺北市士林區中山北路7段141巷旁",
+    "mapPosition": {
+      "lat": 25.1259089,
+      "lng": 121.530518
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6776,6 +7296,10 @@
     },
     "id": "park-fde6f53d6ef1",
     "location": "臺北市士林區天母東路69巷前",
+    "mapPosition": {
+      "lat": 25.119819641,
+      "lng": 121.53398895
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6817,6 +7341,10 @@
     },
     "id": "park-7ec7e0969aee",
     "location": "至誠路一段、雨聲街交叉口",
+    "mapPosition": {
+      "lat": 25.102369308,
+      "lng": 121.53177643
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6875,6 +7403,10 @@
     },
     "id": "park-3a8ef2e05466",
     "location": "臺北市士林區永平街20巷11弄3號對面",
+    "mapPosition": {
+      "lat": 25.090370178,
+      "lng": 121.50602722
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6916,6 +7448,10 @@
     },
     "id": "park-6d149772eb29",
     "location": "臺北市士林區環河北路三段與葫蘆街交口",
+    "mapPosition": {
+      "lat": 25.081850052,
+      "lng": 121.50788116
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -6974,6 +7510,10 @@
     },
     "id": "park-4797ed8d4b9b",
     "location": "臺北市士林區前港街與華齡街交叉口",
+    "mapPosition": {
+      "lat": 25.0860629,
+      "lng": 121.5201556
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7015,6 +7555,10 @@
     },
     "id": "park-b771e00bb2f8",
     "location": "臺北市士林區克強路10巷底",
+    "mapPosition": {
+      "lat": 25.111029,
+      "lng": 121.525193
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7073,6 +7617,10 @@
     },
     "id": "park-a8968857e6a0",
     "location": "臺北市士林區中山北路六段與忠誠路一段交叉口",
+    "mapPosition": {
+      "lat": 25.103420258,
+      "lng": 121.52574158
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7114,6 +7662,10 @@
     },
     "id": "park-fb05488496f1",
     "location": "至誠路一段215號旁(雨農橋附近)",
+    "mapPosition": {
+      "lat": 25.101549149,
+      "lng": 121.53237152
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7155,6 +7707,7 @@
     },
     "id": "park-260d90ceba18",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -7196,6 +7749,10 @@
     },
     "id": "park-ba8ea5575a64",
     "location": "臺北市士林區中正路與志成街交叉口",
+    "mapPosition": {
+      "lat": 25.09669,
+      "lng": 121.53086
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7237,6 +7794,10 @@
     },
     "id": "park-0d961fd1d28a",
     "location": "華聲街20號對面",
+    "mapPosition": {
+      "lat": 25.095979691,
+      "lng": 121.52249146
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7278,6 +7839,10 @@
     },
     "id": "park-f28e3d8896c2",
     "location": "中正路與重慶北路四段交叉處",
+    "mapPosition": {
+      "lat": 25.087499619,
+      "lng": 121.51042175
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7336,6 +7901,10 @@
     },
     "id": "park-394b161ff15f",
     "location": "福港街107巷百齡國小附近",
+    "mapPosition": {
+      "lat": 25.087919235,
+      "lng": 121.51883698
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7377,6 +7946,10 @@
     },
     "id": "park-25ae5869e400",
     "location": "大南路138號對面",
+    "mapPosition": {
+      "lat": 25.089660645,
+      "lng": 121.52198029
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7418,6 +7991,10 @@
     },
     "id": "park-41daf4f2f824",
     "location": "永吉路30巷102弄與松隆路旁",
+    "mapPosition": {
+      "lat": 25.043409348,
+      "lng": 121.56809998
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7476,6 +8053,10 @@
     },
     "id": "park-f429f16d6fc7",
     "location": "承德路五段78號旁（度量衡檢定所旁）",
+    "mapPosition": {
+      "lat": 25.093237,
+      "lng": 121.514454
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7517,6 +8098,10 @@
     },
     "id": "park-5ecb221b3b9a",
     "location": "松山商職西南側松山路650巷",
+    "mapPosition": {
+      "lat": 25.034959793,
+      "lng": 121.58010864
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7575,6 +8160,10 @@
     },
     "id": "park-1e1e0b61dd15",
     "location": "延平北路5段136巷內",
+    "mapPosition": {
+      "lat": 25.082349777,
+      "lng": 121.51113129
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7616,6 +8205,10 @@
     },
     "id": "park-0872420f69cc",
     "location": "臺北市士林區忠勇街40巷20弄底",
+    "mapPosition": {
+      "lat": 25.099050522,
+      "lng": 121.53405762
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7657,6 +8250,7 @@
     },
     "id": "park-a63b0c14eff5",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -7698,6 +8292,10 @@
     },
     "id": "park-2fbac674eb09",
     "location": "臺北市南港區東新街100號之1",
+    "mapPosition": {
+      "lat": 25.046449661,
+      "lng": 121.58746338
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7739,6 +8337,7 @@
     },
     "id": "park-5b993deaef26",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -7780,6 +8379,10 @@
     },
     "id": "park-a7960397cd24",
     "location": "臺北市南港區興南街272巷3號對面",
+    "mapPosition": {
+      "lat": 25.056930542,
+      "lng": 121.60341644
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7821,6 +8424,10 @@
     },
     "id": "park-28f9a3989690",
     "location": "臺北市內湖區內湖路1段715巷旁",
+    "mapPosition": {
+      "lat": 25.080299377,
+      "lng": 121.57811737
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7862,6 +8469,10 @@
     },
     "id": "park-a6694cef4ad4",
     "location": "凱達格蘭大道3號",
+    "mapPosition": {
+      "lat": 25.042286,
+      "lng": 121.514297
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7903,6 +8514,10 @@
     },
     "id": "park-bb0e16969559",
     "location": "臺北市內湖區文德路1號-91號間",
+    "mapPosition": {
+      "lat": 25.078590393,
+      "lng": 121.58421326
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -7944,6 +8559,7 @@
     },
     "id": "park-50f3f6fc24c3",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -8002,6 +8618,10 @@
     },
     "id": "park-b9eb7fda4da0",
     "location": "臺北市水源路199號",
+    "mapPosition": {
+      "lat": 25.025110242,
+      "lng": 121.505861
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -8383,6 +9003,10 @@
     },
     "id": "park-b35d17d4ff76",
     "location": "114臺北市內湖區康樂街191巷16號",
+    "mapPosition": {
+      "lat": 25.0754607987,
+      "lng": 121.6206521126
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -8424,6 +9048,10 @@
     },
     "id": "park-a07b0fe9b4bf",
     "location": "至誠路1段24號對面",
+    "mapPosition": {
+      "lat": 25.101089478,
+      "lng": 121.53668213
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -8465,6 +9093,10 @@
     },
     "id": "park-370d296eef83",
     "location": "臺北市南港區舊莊街一段231號旁",
+    "mapPosition": {
+      "lat": 25.037929535,
+      "lng": 121.62316132
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -8506,6 +9138,10 @@
     },
     "id": "park-973a9a3ef0c0",
     "location": "中山北路六段405巷右側",
+    "mapPosition": {
+      "lat": 25.1140282,
+      "lng": 121.5256861
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -8581,6 +9217,7 @@
     },
     "id": "park-42d470c2ff92",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -8622,6 +9259,10 @@
     },
     "id": "park-c677d3680032",
     "location": "台北市信義區松山路465巷4號",
+    "mapPosition": {
+      "lat": 25.039499283,
+      "lng": 121.57852936
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -8663,6 +9304,10 @@
     },
     "id": "park-9fd722317da5",
     "location": "和平西路1段116號",
+    "mapPosition": {
+      "lat": 25.026720047,
+      "lng": 121.51725006
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -8704,6 +9349,7 @@
     },
     "id": "park-04df61a6dad7",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -8779,6 +9425,10 @@
     },
     "id": "park-6fb118bf1f5b",
     "location": "連雲街37巷與新生南路一段146巷交口.",
+    "mapPosition": {
+      "lat": 25.035209656,
+      "lng": 121.5318222
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -8820,6 +9470,7 @@
     },
     "id": "park-01b97e481017",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -8895,6 +9546,7 @@
     },
     "id": "park-b56614854dad",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -8953,6 +9605,10 @@
     },
     "id": "park-376632bf92c7",
     "location": "寧波西街181巷30號前",
+    "mapPosition": {
+      "lat": 25.026229858,
+      "lng": 121.50995636
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -8994,6 +9650,7 @@
     },
     "id": "park-37f0bd91c468",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9052,6 +9709,7 @@
     },
     "id": "park-b6b66de3326d",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9093,6 +9751,7 @@
     },
     "id": "park-8f7a749b81df",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9168,6 +9827,7 @@
     },
     "id": "park-ff527aba5386",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9209,6 +9869,7 @@
     },
     "id": "park-f422d6e5f7ff",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9250,6 +9911,10 @@
     },
     "id": "park-8a3cd73c8791",
     "location": "齊東街53巷巷口.",
+    "mapPosition": {
+      "lat": 25.041749954,
+      "lng": 121.52829742
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -9325,6 +9990,7 @@
     },
     "id": "park-42d4eba666f8",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9417,6 +10083,7 @@
     },
     "id": "park-714fcbf9e776",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9458,6 +10125,10 @@
     },
     "id": "park-41de92f583c0",
     "location": "內湖路一段667巷9號之1",
+    "mapPosition": {
+      "lat": 25.080978,
+      "lng": 121.576437
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -9499,6 +10170,10 @@
     },
     "id": "park-396b5ed1fa45",
     "location": "港華街40號旁(麗山國中後)",
+    "mapPosition": {
+      "lat": 25.082719803,
+      "lng": 121.57523346
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -9540,6 +10215,7 @@
     },
     "id": "park-ec1e3e8fb407",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9581,6 +10257,7 @@
     },
     "id": "park-689e41f57769",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9622,6 +10299,10 @@
     },
     "id": "park-5e3347006236",
     "location": "環山路一段136巷10弄10號對面",
+    "mapPosition": {
+      "lat": 25.087450027,
+      "lng": 121.56748199
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -9663,6 +10344,10 @@
     },
     "id": "park-c6feba227592",
     "location": "內湖路一段91巷39弄35-1號",
+    "mapPosition": {
+      "lat": 25.088590622,
+      "lng": 121.56137848
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -9704,6 +10389,10 @@
     },
     "id": "park-e92834bce957",
     "location": "內湖成功路二段189號旁",
+    "mapPosition": {
+      "lat": 25.066810608,
+      "lng": 121.59069824
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -9796,6 +10485,7 @@
     },
     "id": "park-4f0c267ea14e",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -9837,6 +10527,10 @@
     },
     "id": "park-113ca99d163b",
     "location": "南京東路六段32號旁",
+    "mapPosition": {
+      "lat": 25.053260803,
+      "lng": 121.57557678
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -9878,6 +10572,10 @@
     },
     "id": "park-e57f017b3d34",
     "location": "新明路428巷13號對面",
+    "mapPosition": {
+      "lat": 25.054130554,
+      "lng": 121.57881165
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -9919,6 +10617,10 @@
     },
     "id": "park-cb3de8c5f682",
     "location": "行善路59巷20弄2號旁",
+    "mapPosition": {
+      "lat": 25.056999207,
+      "lng": 121.57858276
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -9960,6 +10662,10 @@
     },
     "id": "park-35952a3b0f5f",
     "location": "北平東路30號前",
+    "mapPosition": {
+      "lat": 25.046272,
+      "lng": 121.526856
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10086,6 +10792,10 @@
     },
     "id": "park-29f51796c1da",
     "location": "興安街174巷旁",
+    "mapPosition": {
+      "lat": 25.055369,
+      "lng": 121.545445
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10127,6 +10837,10 @@
     },
     "id": "park-ca1386e14f07",
     "location": "撫遠街，松山抽水站兩側",
+    "mapPosition": {
+      "lat": 25.05491066,
+      "lng": 121.56999969
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10168,6 +10882,10 @@
     },
     "id": "park-e9450f99eb44",
     "location": "文德路22巷10號對面",
+    "mapPosition": {
+      "lat": 25.07751,
+      "lng": 121.579352
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10226,6 +10944,7 @@
     },
     "id": "park-7b7e641a8b87",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -10267,6 +10986,10 @@
     },
     "id": "park-344bb2159d12",
     "location": "星雲街150巷18號旁",
+    "mapPosition": {
+      "lat": 25.079809189,
+      "lng": 121.59655762
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10308,6 +11031,10 @@
     },
     "id": "park-ee3f7e2b3879",
     "location": "環山路1段59巷14弄2號對面",
+    "mapPosition": {
+      "lat": 25.085609436,
+      "lng": 121.56900024
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10349,6 +11076,10 @@
     },
     "id": "park-905a4db04b01",
     "location": "內湖路一段217巷旁",
+    "mapPosition": {
+      "lat": 25.083120346,
+      "lng": 121.56439209
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10390,6 +11121,10 @@
     },
     "id": "park-35a3a04a731b",
     "location": "瑞光路498號對面、仁寶電腦公司旁",
+    "mapPosition": {
+      "lat": 25.07959938,
+      "lng": 121.5686264
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10431,6 +11166,10 @@
     },
     "id": "park-c5865a9bbf78",
     "location": "金龍路213巷1弄28號前",
+    "mapPosition": {
+      "lat": 25.08795929,
+      "lng": 121.58795166
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10472,6 +11211,10 @@
     },
     "id": "park-9405fd073b1f",
     "location": "內湖路三段60巷10號前",
+    "mapPosition": {
+      "lat": 25.087080002,
+      "lng": 121.59195709
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10530,6 +11273,10 @@
     },
     "id": "park-0b3ec963a9a5",
     "location": "大湖街131巷18弄61號對面",
+    "mapPosition": {
+      "lat": 25.086339951,
+      "lng": 121.59925079
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10571,6 +11318,7 @@
     },
     "id": "park-01271cb95216",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -10629,6 +11377,10 @@
     },
     "id": "park-3b499159d626",
     "location": "南京東路六段北側（羊稠小段五期重劃區）",
+    "mapPosition": {
+      "lat": 25.06221962,
+      "lng": 121.5861969
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10670,6 +11422,7 @@
     },
     "id": "park-06b01ab7890b",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -10711,6 +11464,7 @@
     },
     "id": "park-da38e201daca",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -10752,6 +11506,7 @@
     },
     "id": "park-7f0ac615d8e4",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -10793,6 +11548,10 @@
     },
     "id": "park-a560e02691bc",
     "location": "民權東路六段120巷3弄1號對面",
+    "mapPosition": {
+      "lat": 25.068229675,
+      "lng": 121.58702087
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10834,6 +11593,10 @@
     },
     "id": "park-59307f19c7f9",
     "location": "成功路二段312巷62號對面",
+    "mapPosition": {
+      "lat": 25.066930771,
+      "lng": 121.58959198
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10892,6 +11655,10 @@
     },
     "id": "park-250766c8edc9",
     "location": "民權東路六段210巷43號旁",
+    "mapPosition": {
+      "lat": 25.065460205,
+      "lng": 121.59584045
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -10933,6 +11700,7 @@
     },
     "id": "park-8058f4f07cb2",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -10991,6 +11759,10 @@
     },
     "id": "park-af94e877ab2c",
     "location": "民權東路六段123巷20弄23號前",
+    "mapPosition": {
+      "lat": 25.069770813,
+      "lng": 121.59176636
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11032,6 +11804,10 @@
     },
     "id": "park-a19b202bdb00",
     "location": "金湖路363巷67弄63號對面(四期重劃)",
+    "mapPosition": {
+      "lat": 25.073539,
+      "lng": 121.599282
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11073,6 +11849,10 @@
     },
     "id": "park-a9e5add4a0db",
     "location": "安泰街45巷11弄旁",
+    "mapPosition": {
+      "lat": 25.07408905,
+      "lng": 121.61863708
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11114,6 +11894,7 @@
     },
     "id": "park-f36ed873c890",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -11189,6 +11970,7 @@
     },
     "id": "park-0ecbe17d7da5",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -11247,6 +12029,7 @@
     },
     "id": "park-41d8acb5417c",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -11288,6 +12071,7 @@
     },
     "id": "park-d3fa5c2aa306",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -11329,6 +12113,10 @@
     },
     "id": "park-86eff5de1b84",
     "location": "康樂街61巷73弄24號對面",
+    "mapPosition": {
+      "lat": 25.070070267,
+      "lng": 121.62069702
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11370,6 +12158,10 @@
     },
     "id": "park-8f73243ba593",
     "location": "安康路448號對面",
+    "mapPosition": {
+      "lat": 25.067119598,
+      "lng": 121.61479187
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11411,6 +12203,7 @@
     },
     "id": "park-e36438c1f0d0",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -11469,6 +12262,10 @@
     },
     "id": "park-d7f7280381c3",
     "location": "民權東路六段296巷121號對面",
+    "mapPosition": {
+      "lat": 25.068910599,
+      "lng": 121.60958862
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11510,6 +12307,7 @@
     },
     "id": "park-be5c2b1bee3f",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -11551,6 +12349,10 @@
     },
     "id": "park-2880bab3a87d",
     "location": "內湖文德路50號至江南街71巷16弄",
+    "mapPosition": {
+      "lat": 25.075090408,
+      "lng": 121.57711792
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11592,6 +12394,10 @@
     },
     "id": "park-7630eb34df0b",
     "location": "內湖路二段175號，國立臺灣戲曲學院旁",
+    "mapPosition": {
+      "lat": 25.08218956,
+      "lng": 121.58428955
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11633,6 +12439,10 @@
     },
     "id": "park-7db2147e003e",
     "location": "康樂街61巷15弄旁",
+    "mapPosition": {
+      "lat": 25.068244,
+      "lng": 121.618814
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11674,6 +12484,10 @@
     },
     "id": "park-47af280fd198",
     "location": "成功路四段223巷旁",
+    "mapPosition": {
+      "lat": 25.084299088,
+      "lng": 121.59662628
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11732,6 +12546,10 @@
     },
     "id": "park-0ee90cae43c5",
     "location": "成功路四段167巷16號對面（康寧國小旁）",
+    "mapPosition": {
+      "lat": 25.081699371,
+      "lng": 121.59528351
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11773,6 +12591,10 @@
     },
     "id": "park-e844315c3b82",
     "location": "內湖路一段387巷3弄5-11號旁(恕德家商旁)",
+    "mapPosition": {
+      "lat": 25.083610535,
+      "lng": 121.57038879
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11814,6 +12636,10 @@
     },
     "id": "park-4f7de66ceeb3",
     "location": "台北市內湖區港墘里瑞光路393號",
+    "mapPosition": {
+      "lat": 25.0774149,
+      "lng": 121.5729968
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -11855,6 +12681,7 @@
     },
     "id": "park-88f4faf1c70a",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -11896,6 +12723,7 @@
     },
     "id": "park-a564c4b68dbe",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -11937,6 +12765,7 @@
     },
     "id": "park-b299b71bbb69",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -11978,6 +12807,7 @@
     },
     "id": "park-ac8a79b28c26",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12019,6 +12849,7 @@
     },
     "id": "park-d154441f364d",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12060,6 +12891,10 @@
     },
     "id": "park-8a433a00bfa8",
     "location": "臨沂街75巷11號",
+    "mapPosition": {
+      "lat": 25.034910202,
+      "lng": 121.52876282
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -12101,6 +12936,10 @@
     },
     "id": "park-9cfedb3899c7",
     "location": "中央社區翠山街與中社路二段口",
+    "mapPosition": {
+      "lat": 25.10845,
+      "lng": 121.56995
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -12142,6 +12981,10 @@
     },
     "id": "park-95701a49dfd6",
     "location": "南港路三段109巷南側",
+    "mapPosition": {
+      "lat": 25.051391,
+      "lng": 121.588752
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -12183,6 +13026,7 @@
     },
     "id": "park-16380ba730d3",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12224,6 +13068,7 @@
     },
     "id": "park-0fde4295006b",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12316,6 +13161,7 @@
     },
     "id": "park-d46bef3578cf",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12357,6 +13203,7 @@
     },
     "id": "park-44a6b20d0ff0",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12415,6 +13262,7 @@
     },
     "id": "park-a00e40b5eb47",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12507,6 +13355,7 @@
     },
     "id": "park-bdafaf359d21",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12548,6 +13397,7 @@
     },
     "id": "park-544345ac8e72",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12589,6 +13439,7 @@
     },
     "id": "park-3d5d8526fce6",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12630,6 +13481,7 @@
     },
     "id": "park-228c8e9e7ac4",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12671,6 +13523,7 @@
     },
     "id": "park-7bbec0e87bd9",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12712,6 +13565,7 @@
     },
     "id": "park-c73466d2b1df",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12753,6 +13607,7 @@
     },
     "id": "park-2acd4ec88390",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12794,6 +13649,7 @@
     },
     "id": "park-1a8efacae25f",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12835,6 +13691,7 @@
     },
     "id": "park-fab84bd60b05",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12876,6 +13733,7 @@
     },
     "id": "park-1138c777b79b",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12917,6 +13775,7 @@
     },
     "id": "park-e3813f289fc3",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12958,6 +13817,7 @@
     },
     "id": "park-efebfc37b68f",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -12999,6 +13859,7 @@
     },
     "id": "park-03bb77d059dd",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13040,6 +13901,7 @@
     },
     "id": "park-c4c0e762ea2a",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13081,6 +13943,7 @@
     },
     "id": "park-ce93a864c63e",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13122,6 +13985,7 @@
     },
     "id": "park-01b64c7e67bf",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13163,6 +14027,7 @@
     },
     "id": "park-10c4c952a81c",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13204,6 +14069,7 @@
     },
     "id": "park-27ab30b613cf",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13245,6 +14111,7 @@
     },
     "id": "park-836e7e166ca0",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13286,6 +14153,7 @@
     },
     "id": "park-098cbfeb4a4d",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13327,6 +14195,7 @@
     },
     "id": "park-7a9b495b4ae8",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13368,6 +14237,7 @@
     },
     "id": "park-4160c18f1162",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13409,6 +14279,7 @@
     },
     "id": "park-2d77463668e2",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13450,6 +14321,7 @@
     },
     "id": "park-de0343bd91e1",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13491,6 +14363,7 @@
     },
     "id": "park-c2015ef8b521",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13532,6 +14405,7 @@
     },
     "id": "park-0e7d1007e6ec",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13573,6 +14447,7 @@
     },
     "id": "park-544cbebcea2e",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13631,6 +14506,7 @@
     },
     "id": "park-4c6da1f2736b",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13706,6 +14582,7 @@
     },
     "id": "park-c936df78243f",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13747,6 +14624,7 @@
     },
     "id": "park-4f9e8ab0ad28",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13788,6 +14666,7 @@
     },
     "id": "park-011b5d7892b7",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13829,6 +14708,7 @@
     },
     "id": "park-5d74d37d0a90",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13870,6 +14750,7 @@
     },
     "id": "park-9f2370bf165a",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13911,6 +14792,7 @@
     },
     "id": "park-ec7a0e307494",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13952,6 +14834,7 @@
     },
     "id": "park-25a49edc7c2e",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -13993,6 +14876,7 @@
     },
     "id": "park-bb1ffc1c9788",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -14034,6 +14918,7 @@
     },
     "id": "park-8f0e85e82f78",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -14075,6 +14960,10 @@
     },
     "id": "park-9b04637ef53a",
     "location": "信義路五段150巷14弄旁",
+    "mapPosition": {
+      "lat": 25.029779434,
+      "lng": 121.57002258
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14116,6 +15005,10 @@
     },
     "id": "park-74406163096c",
     "location": "福德街309巷19號對面",
+    "mapPosition": {
+      "lat": 25.037939072,
+      "lng": 121.58853912
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14157,6 +15050,10 @@
     },
     "id": "park-08c612e5ce9d",
     "location": "南港區中坡南路55號",
+    "mapPosition": {
+      "lat": 25.042549133,
+      "lng": 121.58550262
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14198,6 +15095,10 @@
     },
     "id": "park-73d89185a15a",
     "location": "松勤路與莊敬路交口",
+    "mapPosition": {
+      "lat": 25.031639099,
+      "lng": 121.56175232
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14239,6 +15140,10 @@
     },
     "id": "park-29b145180594",
     "location": "南港路一段360號南側交通資訊:公車南港行政中心站旁，或捷運南港站、臺鐵南港站步行約5分鐘",
+    "mapPosition": {
+      "lat": 25.054019928,
+      "lng": 121.60690308
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14280,6 +15185,10 @@
     },
     "id": "park-de4fb29de8cb",
     "location": "信義路六段76巷2弄",
+    "mapPosition": {
+      "lat": 25.033910751,
+      "lng": 121.57614899
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14321,6 +15230,10 @@
     },
     "id": "park-bdb54d06cb3f",
     "location": "臺北市南港區重陽路120號旁交通資訊:公車中國電視公司站旁",
+    "mapPosition": {
+      "lat": 25.056200027,
+      "lng": 121.59915161
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14362,6 +15275,10 @@
     },
     "id": "park-db691d88a228",
     "location": "永吉路30巷167弄底",
+    "mapPosition": {
+      "lat": 25.0422291931,
+      "lng": 121.5698486381
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14403,6 +15320,10 @@
     },
     "id": "park-4cfac46bcd16",
     "location": "松平路77號旁",
+    "mapPosition": {
+      "lat": 25.030929565,
+      "lng": 121.56672668
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14444,6 +15365,10 @@
     },
     "id": "park-1560b3dd330e",
     "location": "永吉路278巷57弄內",
+    "mapPosition": {
+      "lat": 25.043590546,
+      "lng": 121.57504272
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14485,6 +15410,10 @@
     },
     "id": "park-5ddb389d1a9b",
     "location": "永吉路30巷157弄底",
+    "mapPosition": {
+      "lat": 25.0423805333,
+      "lng": 121.5696237077
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14526,6 +15455,10 @@
     },
     "id": "park-42027c4c62bc",
     "location": "興華路114巷交通資訊:公車興華路站步行約3分鐘，或捷運南港站、臺鐵南港站步行約15分鐘",
+    "mapPosition": {
+      "lat": 25.056770325,
+      "lng": 121.60478973
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14567,6 +15500,10 @@
     },
     "id": "park-c14e51ca5a6e",
     "location": "興南街與重陽路交叉口交通資訊:搭乘公車紅32605副線至興華路站步行約3分鐘即可到達搭乘捷運捷運至捷",
+    "mapPosition": {
+      "lat": 25.055120468,
+      "lng": 121.59739685
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14608,6 +15545,10 @@
     },
     "id": "park-c69e62a45509",
     "location": "松山路515巷",
+    "mapPosition": {
+      "lat": 25.039060593,
+      "lng": 121.57894897
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14649,6 +15590,10 @@
     },
     "id": "park-6de88647b8e9",
     "location": "信義路六段76巷8弄與松德路307巷",
+    "mapPosition": {
+      "lat": 25.031480789,
+      "lng": 121.5772934
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14690,6 +15635,10 @@
     },
     "id": "park-8dec4c6db48b",
     "location": "基隆路一段109巷與松隆路邊",
+    "mapPosition": {
+      "lat": 25.043830872,
+      "lng": 121.56736755
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14731,6 +15680,10 @@
     },
     "id": "park-68e874a4ed22",
     "location": "松信路與基隆路一段35巷7弄邊",
+    "mapPosition": {
+      "lat": 25.047569275,
+      "lng": 121.57183075
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14772,6 +15725,10 @@
     },
     "id": "park-e31bfb752883",
     "location": "富陽街92號前",
+    "mapPosition": {
+      "lat": 25.021009445,
+      "lng": 121.55670166
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14813,6 +15770,10 @@
     },
     "id": "park-af7e191227ba",
     "location": "忠孝東路五段703巷1弄與松山路393巷",
+    "mapPosition": {
+      "lat": 25.042299271,
+      "lng": 121.57911682
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14854,6 +15815,10 @@
     },
     "id": "park-93dfdf0d56e4",
     "location": "南港區東新街170之1號",
+    "mapPosition": {
+      "lat": 25.043069839,
+      "lng": 121.59191132
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14895,6 +15860,10 @@
     },
     "id": "park-afd2c8eb9032",
     "location": "吳興街432巷114號",
+    "mapPosition": {
+      "lat": 25.023290634,
+      "lng": 121.56793976
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14936,6 +15905,10 @@
     },
     "id": "park-66ccbdfa64c5",
     "location": "虎林街164巷與松德路邊",
+    "mapPosition": {
+      "lat": 25.038589478,
+      "lng": 121.57489014
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -14977,6 +15950,10 @@
     },
     "id": "park-9172bd3b34f3",
     "location": "忠孝東路五段、林口街口",
+    "mapPosition": {
+      "lat": 25.042230606,
+      "lng": 121.58074188
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15018,6 +15995,10 @@
     },
     "id": "park-db739b8dcfb5",
     "location": "吳興街583巷與600巷67弄間",
+    "mapPosition": {
+      "lat": 25.023139954,
+      "lng": 121.56819916
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15059,6 +16040,10 @@
     },
     "id": "park-b02fb5534758",
     "location": "中坡北路、松隆路口(松山車站前)",
+    "mapPosition": {
+      "lat": 25.04693985,
+      "lng": 121.58010101
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15100,6 +16085,7 @@
     },
     "id": "park-87b0d299b058",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -15141,6 +16127,10 @@
     },
     "id": "park-1fa626cffc56",
     "location": "基隆路一段380巷 與光復南路473巷旁",
+    "mapPosition": {
+      "lat": 25.034269333,
+      "lng": 121.55924988
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15182,6 +16172,10 @@
     },
     "id": "park-8744f8f1b3f9",
     "location": "和平東路三段435巷7弄",
+    "mapPosition": {
+      "lat": 25.019079208,
+      "lng": 121.55937195
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15223,6 +16217,7 @@
     },
     "id": "park-869b029ccbfb",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -15264,6 +16259,10 @@
     },
     "id": "park-036c5239e820",
     "location": "虎林街202巷66弄",
+    "mapPosition": {
+      "lat": 25.036689758,
+      "lng": 121.57534027
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15305,6 +16304,10 @@
     },
     "id": "park-e5c19f5814d1",
     "location": "福德街與大道路口",
+    "mapPosition": {
+      "lat": 25.038240433,
+      "lng": 121.58184814
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15346,6 +16349,10 @@
     },
     "id": "park-3fa54110da38",
     "location": "吳興街156巷40弄與吳興街118巷間",
+    "mapPosition": {
+      "lat": 25.028579712,
+      "lng": 121.55954742
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15387,6 +16394,7 @@
     },
     "id": "park-25ac6bb476d3",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -15428,6 +16436,10 @@
     },
     "id": "park-3024368ae09e",
     "location": "莊敬路289巷口",
+    "mapPosition": {
+      "lat": 25.02989006,
+      "lng": 121.56394196
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15469,6 +16481,10 @@
     },
     "id": "park-9ca27d33aae3",
     "location": "研究院路二段35巷23弄",
+    "mapPosition": {
+      "lat": 25.047260284,
+      "lng": 121.61650848
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15510,6 +16526,10 @@
     },
     "id": "park-02ceb77a6b23",
     "location": "舊莊街一段145巷12號前交通資訊:公車舊莊國小站步行約3分鐘",
+    "mapPosition": {
+      "lat": 25.041370392,
+      "lng": 121.62026978
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15551,6 +16571,10 @@
     },
     "id": "park-8d146d8cf7b0",
     "location": "永吉路127巷與松隆路99號邊",
+    "mapPosition": {
+      "lat": 25.046039581,
+      "lng": 121.57050323
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15592,6 +16616,10 @@
     },
     "id": "park-a2d104650573",
     "location": "松隆路272號與永吉路225巷邊",
+    "mapPosition": {
+      "lat": 25.047689438,
+      "lng": 121.57434082
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15633,6 +16661,10 @@
     },
     "id": "park-e6914af10129",
     "location": "天母東路22巷23號對面",
+    "mapPosition": {
+      "lat": 25.116750717,
+      "lng": 121.532547
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15674,6 +16706,7 @@
     },
     "id": "park-49049ceb0ff7",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -15715,6 +16748,10 @@
     },
     "id": "park-f2f2bc1b9b45",
     "location": "萬大路424巷及486巷68弄之間",
+    "mapPosition": {
+      "lat": 25.020950317,
+      "lng": 121.49524689
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15756,6 +16793,10 @@
     },
     "id": "park-cbcdad07f125",
     "location": "新生南路以東,信義路三段以南",
+    "mapPosition": {
+      "lat": 25.0333004,
+      "lng": 121.5358429
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15797,6 +16838,10 @@
     },
     "id": "park-a1e2ba4bf22b",
     "location": "德昌街與西園路二段281巷交叉口",
+    "mapPosition": {
+      "lat": 25.023300171,
+      "lng": 121.49236298
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15838,6 +16883,10 @@
     },
     "id": "park-7b50f3fecdd4",
     "location": "環河南路二段159巷邊",
+    "mapPosition": {
+      "lat": 25.033210754,
+      "lng": 121.49289703
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15879,6 +16928,10 @@
     },
     "id": "park-4f6eba61ca23",
     "location": "臺北市萬華區寶興街140巷17弄",
+    "mapPosition": {
+      "lat": 25.024124,
+      "lng": 121.49425
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15920,6 +16973,10 @@
     },
     "id": "park-9ab299b3f8ab",
     "location": "桂林路與永福街之間(老松國小對面)",
+    "mapPosition": {
+      "lat": 25.038520813,
+      "lng": 121.50273895
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -15961,6 +17018,10 @@
     },
     "id": "park-af234e6c6dee",
     "location": "長順街46巷旁",
+    "mapPosition": {
+      "lat": 25.031850815,
+      "lng": 121.48902893
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16002,6 +17063,10 @@
     },
     "id": "park-7861ef638d29",
     "location": "東園街67巷及73巷之間(西園國小對面)",
+    "mapPosition": {
+      "lat": 25.026955,
+      "lng": 121.497882
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16043,6 +17108,10 @@
     },
     "id": "park-06e7872d640e",
     "location": "東園街154巷旁",
+    "mapPosition": {
+      "lat": 25.022790909,
+      "lng": 121.49746704
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16084,6 +17153,10 @@
     },
     "id": "park-6334b0e02555",
     "location": "大理街160巷旁",
+    "mapPosition": {
+      "lat": 25.0335490551,
+      "lng": 121.4946462926
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16142,6 +17215,10 @@
     },
     "id": "park-a2f445435822",
     "location": "金華街164巷1弄3號",
+    "mapPosition": {
+      "lat": 25.029590607,
+      "lng": 121.53117371
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16183,6 +17260,10 @@
     },
     "id": "park-020623df1777",
     "location": "永康街17巷口",
+    "mapPosition": {
+      "lat": 25.031620026,
+      "lng": 121.52971649
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16224,6 +17305,10 @@
     },
     "id": "park-725c1c7b7545",
     "location": "金山南路二段92巷底",
+    "mapPosition": {
+      "lat": 25.0309597984,
+      "lng": 121.5247560551
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16265,6 +17350,10 @@
     },
     "id": "park-3fa862a0edab",
     "location": "金山南路二段30巷",
+    "mapPosition": {
+      "lat": 25.0329003787,
+      "lng": 121.5268770542
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16306,6 +17395,10 @@
     },
     "id": "park-1723835fe4ce",
     "location": "金山南路2段203巷及麗水街口",
+    "mapPosition": {
+      "lat": 25.027980804,
+      "lng": 121.52794647
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16347,6 +17440,10 @@
     },
     "id": "park-6dc5a3cb6d43",
     "location": "師大路浦城街口",
+    "mapPosition": {
+      "lat": 25.024599075,
+      "lng": 121.52837372
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16388,6 +17485,7 @@
     },
     "id": "park-b804edfbd5a7",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -16429,6 +17527,10 @@
     },
     "id": "park-306604526681",
     "location": "泰順街27巷旁",
+    "mapPosition": {
+      "lat": 25.024620056,
+      "lng": 121.5316391
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16470,6 +17572,10 @@
     },
     "id": "park-3491d95d184b",
     "location": "溫州街46巷",
+    "mapPosition": {
+      "lat": 25.021909714,
+      "lng": 121.53289795
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16511,6 +17617,10 @@
     },
     "id": "park-2f172c865630",
     "location": "瑞安街155巷口",
+    "mapPosition": {
+      "lat": 25.026130676,
+      "lng": 121.53935242
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16552,6 +17662,10 @@
     },
     "id": "park-f6508ec0946d",
     "location": "信義路3段147巷內",
+    "mapPosition": {
+      "lat": 25.036340714,
+      "lng": 121.54225922
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16593,6 +17707,10 @@
     },
     "id": "park-f04f864187cb",
     "location": "羅斯福路三段284巷1號前",
+    "mapPosition": {
+      "lat": 25.016170502,
+      "lng": 121.53211975
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16634,6 +17752,10 @@
     },
     "id": "park-0f54221e5821",
     "location": "臺北市吳興街7巷",
+    "mapPosition": {
+      "lat": 25.032520294,
+      "lng": 121.56140137
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16675,6 +17797,7 @@
     },
     "id": "park-e5b0428c3604",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -16733,6 +17856,7 @@
     },
     "id": "park-f022cc563b77",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -16774,6 +17898,10 @@
     },
     "id": "park-f71dca6b49f9",
     "location": "敦化南路2段81巷口右側",
+    "mapPosition": {
+      "lat": 25.029680252,
+      "lng": 121.54933167
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16815,6 +17943,10 @@
     },
     "id": "park-4193f5d9ab88",
     "location": "牯嶺街141號前",
+    "mapPosition": {
+      "lat": 25.02312088,
+      "lng": 121.51867676
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16873,6 +18005,10 @@
     },
     "id": "park-dc3333284cc4",
     "location": "南昌路二段與和平西路一段交口",
+    "mapPosition": {
+      "lat": 25.026819229,
+      "lng": 121.52020264
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16914,6 +18050,10 @@
     },
     "id": "park-0a2068584609",
     "location": "仁愛路二段65巷1弄口",
+    "mapPosition": {
+      "lat": 25.039039612,
+      "lng": 121.53085327
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16955,6 +18095,10 @@
     },
     "id": "park-083208ba1138",
     "location": "忠孝東路二段134巷對面",
+    "mapPosition": {
+      "lat": 25.041830063,
+      "lng": 121.53202057
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -16996,6 +18140,10 @@
     },
     "id": "park-02cedf64fa0e",
     "location": "華西街21巷內(桂林路與華西街口)",
+    "mapPosition": {
+      "lat": 25.038669586,
+      "lng": 121.49865723
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17037,6 +18185,10 @@
     },
     "id": "park-ba1ff052bcaf",
     "location": "臺北市南港區重陽路187巷旁",
+    "mapPosition": {
+      "lat": 25.057439804,
+      "lng": 121.60373688
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17078,6 +18230,10 @@
     },
     "id": "park-d50143eaa271",
     "location": "南港區經貿二路106巷",
+    "mapPosition": {
+      "lat": 25.057929993,
+      "lng": 121.61538696
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17136,6 +18292,10 @@
     },
     "id": "park-80b3a837ca62",
     "location": "西園路一段與艋舺大道交叉口",
+    "mapPosition": {
+      "lat": 25.032659531,
+      "lng": 121.49720764
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17211,6 +18371,10 @@
     },
     "id": "park-fd9425f9e0ad",
     "location": "敦化南路1段236巷與仁愛路4段71巷交口",
+    "mapPosition": {
+      "lat": 25.0404019091,
+      "lng": 121.5469086971
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17252,6 +18416,10 @@
     },
     "id": "park-cb6aaef2576a",
     "location": "環河南路一段、長沙街二段交口",
+    "mapPosition": {
+      "lat": 25.041500092,
+      "lng": 121.49992371
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17293,6 +18461,10 @@
     },
     "id": "park-1ea29aaacfa0",
     "location": "環河南路二段100巷內",
+    "mapPosition": {
+      "lat": 25.037260056,
+      "lng": 121.49543762
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17334,6 +18506,7 @@
     },
     "id": "park-7be87dd96f50",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -17375,6 +18548,10 @@
     },
     "id": "park-95465544f4e8",
     "location": "復興南路至建國南路",
+    "mapPosition": {
+      "lat": 25.043609619,
+      "lng": 121.54312134
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17416,6 +18593,7 @@
     },
     "id": "park-3489106f8c0b",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -17457,6 +18635,10 @@
     },
     "id": "park-09732812a8e6",
     "location": "復興南路2段78巷42弄",
+    "mapPosition": {
+      "lat": 25.030490875,
+      "lng": 121.54160309
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17498,6 +18680,10 @@
     },
     "id": "park-dfa3d4a528d1",
     "location": "台北市大安區瑞安街214巷",
+    "mapPosition": {
+      "lat": 25.027650833,
+      "lng": 121.54016113
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17539,6 +18725,7 @@
     },
     "id": "park-1f5e5208cec0",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -17580,6 +18767,10 @@
     },
     "id": "park-2fb533c2d3ac",
     "location": "信義路3段157巷10弄",
+    "mapPosition": {
+      "lat": 25.034540176,
+      "lng": 121.54273224
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17621,6 +18812,10 @@
     },
     "id": "park-eaaec75b1ea6",
     "location": "復興南路1段313巷",
+    "mapPosition": {
+      "lat": 25.034509659,
+      "lng": 121.54447937
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17662,6 +18857,10 @@
     },
     "id": "park-142a6b31c2e4",
     "location": "大安路1段224巷口",
+    "mapPosition": {
+      "lat": 25.034130096,
+      "lng": 121.5457077
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17703,6 +18902,10 @@
     },
     "id": "park-2d5bf660b1a4",
     "location": "復興南路1段279巷",
+    "mapPosition": {
+      "lat": 25.035779953,
+      "lng": 121.54486084
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17744,6 +18947,10 @@
     },
     "id": "park-90bfc29f0fa6",
     "location": "大安路1段169巷",
+    "mapPosition": {
+      "lat": 25.036619186,
+      "lng": 121.54624176
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17785,6 +18992,10 @@
     },
     "id": "park-87090fdef533",
     "location": "信義路四段265巷12弄",
+    "mapPosition": {
+      "lat": 25.034460068,
+      "lng": 121.55370331
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17843,6 +19054,7 @@
     },
     "id": "park-9979b841abd3",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -17884,6 +19096,10 @@
     },
     "id": "park-2f8863384e61",
     "location": "瑞安街23巷24弄",
+    "mapPosition": {
+      "lat": 25.030630112,
+      "lng": 121.54532623
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17925,6 +19141,10 @@
     },
     "id": "park-007d1195e0b0",
     "location": "復興南路2段125巷20弄",
+    "mapPosition": {
+      "lat": 25.028930664,
+      "lng": 121.54482269
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -17966,6 +19186,10 @@
     },
     "id": "park-0e36a1135f81",
     "location": "和平東路2段118巷6弄",
+    "mapPosition": {
+      "lat": 25.023490906,
+      "lng": 121.54251862
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18007,6 +19231,10 @@
     },
     "id": "park-742a97366a01",
     "location": "和平東路2段96巷底",
+    "mapPosition": {
+      "lat": 25.022659302,
+      "lng": 121.54090881
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18048,6 +19276,10 @@
     },
     "id": "park-63b00e2d9d94",
     "location": "和平東路2段311巷43弄",
+    "mapPosition": {
+      "lat": 25.025400162,
+      "lng": 121.54656982
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18089,6 +19321,10 @@
     },
     "id": "park-5722aab64da2",
     "location": "和平東路3段119巷15號對面",
+    "mapPosition": {
+      "lat": 25.02545929,
+      "lng": 121.5512085
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18130,6 +19366,10 @@
     },
     "id": "park-303c32a3bfb0",
     "location": "通化街186巷",
+    "mapPosition": {
+      "lat": 25.026910782,
+      "lng": 121.55291748
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18171,6 +19411,10 @@
     },
     "id": "park-68272baa7869",
     "location": "基隆路2段132巷13號",
+    "mapPosition": {
+      "lat": 25.028160095,
+      "lng": 121.55574036
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18212,6 +19456,10 @@
     },
     "id": "park-80dad41f43c9",
     "location": "文昌街與通化街口",
+    "mapPosition": {
+      "lat": 25.032159805,
+      "lng": 121.5545578
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18253,6 +19501,10 @@
     },
     "id": "park-4a4d4d0d3c61",
     "location": "敦化南路2段319號旁",
+    "mapPosition": {
+      "lat": 25.022529602,
+      "lng": 121.54927826
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18294,6 +19546,10 @@
     },
     "id": "park-4c5d7f089226",
     "location": "樂業街與嘉興街口",
+    "mapPosition": {
+      "lat": 25.021369934,
+      "lng": 121.55194855
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18335,6 +19591,10 @@
     },
     "id": "park-a8cfb2a51fa5",
     "location": "和平東路3段308巷15弄",
+    "mapPosition": {
+      "lat": 25.019760132,
+      "lng": 121.55599213
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18376,6 +19636,10 @@
     },
     "id": "park-75323dd36fd9",
     "location": "延吉街131巷",
+    "mapPosition": {
+      "lat": 25.042570114,
+      "lng": 121.55577087
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18417,6 +19681,10 @@
     },
     "id": "park-cadaf8a758c7",
     "location": "復興南路1段135巷與大安路1段路口",
+    "mapPosition": {
+      "lat": 25.042409897,
+      "lng": 121.54572296
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18475,6 +19743,10 @@
     },
     "id": "park-90c51040e25f",
     "location": "羅斯福路3段283巷與新生南路3段86巷交叉口",
+    "mapPosition": {
+      "lat": 25.018800735,
+      "lng": 121.53134155
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18516,6 +19788,10 @@
     },
     "id": "park-a35f362e1960",
     "location": "忠孝東路3段237巷",
+    "mapPosition": {
+      "lat": 25.042490005,
+      "lng": 121.54090881
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18557,6 +19833,10 @@
     },
     "id": "park-38bc7e966886",
     "location": "新生南路1段157巷19號",
+    "mapPosition": {
+      "lat": 25.035400391,
+      "lng": 121.53569794
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18598,6 +19878,7 @@
     },
     "id": "park-977ce8cb55e9",
     "location": null,
+    "mapPosition": null,
     "sourceRecords": [
       {
         "coordinates": {
@@ -18639,6 +19920,10 @@
     },
     "id": "park-b8879e8909e6",
     "location": "仁愛路3段5巷3弄18號",
+    "mapPosition": {
+      "lat": 25.039510727,
+      "lng": 121.53505707
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18680,6 +19965,10 @@
     },
     "id": "park-0ecea955fc6b",
     "location": "安東街.復興南路1段126巷內",
+    "mapPosition": {
+      "lat": 25.042760849,
+      "lng": 121.54280853
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18721,6 +20010,10 @@
     },
     "id": "park-37fa6a067445",
     "location": "永吉路30巷167弄底",
+    "mapPosition": {
+      "lat": 25.042089462,
+      "lng": 121.56984711
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18762,6 +20055,10 @@
     },
     "id": "park-ee767884cd04",
     "location": "虎林街50巷與永吉路321巷邊",
+    "mapPosition": {
+      "lat": 25.046760559,
+      "lng": 121.57514191
+    },
     "sourceRecords": [
       {
         "coordinates": {
@@ -18803,6 +20100,10 @@
     },
     "id": "park-08761ed44b08",
     "location": "吳興街220巷59弄旁(台北醫學院斜對)",
+    "mapPosition": {
+      "lat": 25.026330948,
+      "lng": 121.56025696
+    },
     "sourceRecords": [
       {
         "coordinates": {

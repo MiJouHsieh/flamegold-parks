@@ -1,6 +1,8 @@
 import type { RawPlayground, Park } from "../types/park";
 
-export function transformPlayground(raw: RawPlayground): Omit<Park, "id"> {
+export function transformPlayground(
+	raw: RawPlayground,
+): Omit<Park, "id" | "location" | "mapPosition"> {
 	return {
 		name: raw.公園名稱,
 		district: raw.行政區,

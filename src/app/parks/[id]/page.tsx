@@ -7,9 +7,7 @@ import { RiArrowLeftSLine } from "react-icons/ri";
 import { Badge } from "@/components/ui/badge";
 import ParkReportsSection from "@/src/app/parks/ParkReportsSection";
 
-function ParkMap() {
-	return <div>ParkMap</div>;
-}
+import ParkMap from "@/data/ParkMap";
 
 type ParkDetailProps = {
 	params: Promise<{ id: string }>;
@@ -67,7 +65,17 @@ export default async function ParkDetailPage({ params }: ParkDetailProps) {
 				/>
 				{/* map */}
 			</div>
-			<ParkMap />
+			
+			{park.mapPosition ? (
+				<ParkMap
+					key={park.id}
+					name={park.name}
+					position={park.mapPosition}
+				/>
+			) : (
+				<p>目前沒有這座公園的定位資料。</p>
+			)}
+
 			<div className="bg-secondary-foreground/10 flex flex-col gap-4 rounded-sm p-4 text-base">
 				<p>
 					若需要市府協助報修，請撥打{" "}

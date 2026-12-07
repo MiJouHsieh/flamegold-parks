@@ -94,6 +94,8 @@ type RawParkBasic = {
 	pm_name: string;
 	pm_regions: string;
 	pm_location?: string | null;
+	pm_Latitude?: unknown;
+	pm_Longitude?: unknown;
 };
 
 function isRawParkBasic(item: unknown): item is RawParkBasic {
@@ -106,15 +108,7 @@ function isRawParkBasic(item: unknown): item is RawParkBasic {
 		(row.pm_location == null || typeof row.pm_location === "string")
 	);
 }
-
-//在 map 前，定義怎麼找位置
-const basicParks = basicData.filter(isRawParkBasic);
-const normalizeDistrict = (value: string) => value.trim().replace(/區$/, "");
-
-// 左邊是遊戲場資料的「行政區|名稱」，右邊是基本資料裡的名稱
-const nameAliases = new Map([["南港|新勝兒童遊樂場", "新勝公園"]]);
-
-function findLocation(park: RawPlayground): string | null {
+function findBasicPark(park: RawPlayground): RawParkBasic | null {
 	const district = normalizeDistrict(park.行政區);
 	const name = park.公園名稱.trim();
 	const lookupName = nameAliases.get(`${district}|${name}`) ?? name;
@@ -125,9 +119,33 @@ function findLocation(park: RawPlayground): string | null {
 			row.pm_name.trim() === lookupName,
 	);
 
-	if (matches.length !== 1) return null;
-	return matches[0].pm_location?.trim() || null;
+	return matches.length === 1 ? matches[0] : null;
 }
+
+type MapPosition = { lat: number; lng: number };
+
+function getMapPosition(park: RawParkBasic | null): MapPosition | null {
+	const rawLat = park?.pm_Latitude;
+	const rawLng = park?.pm_Longitude;
+
+	if (typeof rawLat !== "string" || rawLat.trim() === "") return null;
+	if (typeof rawLng !== "string" || rawLng.trim() === "") return null;
+
+	const lat = Number(rawLat);
+	const lng = Number(rawLng);
+
+	if (!Number.isFinite(lat) || Math.abs(lat) > 90) return null;
+	if (!Number.isFinite(lng) || Math.abs(lng) > 180) return null;
+
+	return { lat, lng };
+}
+
+//在 map 前，定義怎麼找位置
+const basicParks = basicData.filter(isRawParkBasic);
+const normalizeDistrict = (value: string) => value.trim().replace(/區$/, "");
+
+// 左邊是遊戲場資料的「行政區|名稱」，右邊是基本資料裡的名稱
+const nameAliases = new Map([["南港|新勝兒童遊樂場", "新勝公園"]]);
 
 // 依「行政區|公園名稱」分組
 const parkGroups = new Map<string, RawPlayground[]>();
@@ -147,17 +165,20 @@ for (const row of uniquePlaygrounds) {
 // 每一組輸出一座公園，保留各筆紀錄的座標與設施
 const parks = Array.from(parkGroups, ([key, rows]) => {
 	const firstRow = rows[0];
+	const basicPark = findBasicPark(firstRow);
 	const records = rows.map((row) => transformPlayground(row));
 
 	return {
 		...records[0],
 		id: generateParkId(key),
-		location: findLocation(firstRow),
+		location: basicPark?.pm_location?.trim() || null,
+		mapPosition: getMapPosition(basicPark),
 		sourceRecords: records.map(({ coordinates, equipment }) => ({
 			coordinates,
 			equipment,
 		})),
 	} satisfies Park & {
+		mapPosition: MapPosition | null;
 		sourceRecords: Pick<Park, "coordinates" | "equipment">[];
 	};
 });
