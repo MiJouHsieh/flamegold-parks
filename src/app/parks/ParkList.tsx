@@ -1,31 +1,10 @@
-"use client";
-
-import { useState } from "react";
-import Link from "next/link";
-
-import { getAvailableEquipment } from "@/src/lib/getAvailableEquipment";
 import type { Park } from "@/src/types/park";
-import { IoSearch, IoClose, IoArrowForward } from "react-icons/io5";
-
-import {
-	InputGroup,
-	InputGroupAddon,
-	InputGroupInput,
-	InputGroupButton,
-} from "@/components/ui/input-group";
+import Link from "next/link";
+import { getAvailableEquipment } from "@/src/lib/getAvailableEquipment";
+import { IoArrowForward, IoCheckmarkSharp, IoFlag } from "react-icons/io5";
+import { IoMdHeart, IoMdHeartEmpty } from "react-icons/io";
 
 import { Button } from "@/components/ui/button";
-
-import {
-	Select,
-	SelectContent,
-	SelectGroup,
-	SelectItem,
-	SelectTrigger,
-	SelectValue,
-	SelectLabel,
-} from "@/components/ui/select";
-
 import {
 	Card,
 	CardContent,
@@ -35,7 +14,6 @@ import {
 } from "@/components/ui/card";
 
 import { Badge } from "@/components/ui/badge";
-
 import {
 	Pagination,
 	PaginationContent,
@@ -46,107 +24,31 @@ import {
 	PaginationPrevious,
 } from "@/components/ui/pagination";
 
-type ParkCardProps = {
-	park: Park;
-};
-
-type InputSearchProps = {
-	value: string;
-	onChange: (value: string) => void;
-};
-
-type SelectDistrictProps = {
-	value: string;
-	onValueChange: (value: string) => void;
-};
 type PaginationSectionProps = {
 	currentPage: number;
 	totalPages: number;
 	onPageChange: (page: number) => void;
 };
+type ParkCardProps = {
+	park: Park;
+	isLiked: boolean;
+	isReported: boolean;
+	isVisited: boolean;
+	onToggleLike: () => void;
+};
+type ParkListProps = {
+	parks: Park[];
+	currentPage: number;
+	onPageChange: (page: number) => void;
+	onResetFilters: () => void;
 
-const districts = [
-	{ label: "全部行政區", value: "全部行政區" },
-	{ label: "北投區", value: "北投" },
-	{ label: "中正區", value: "中正" },
-	{ label: "中山區", value: "中山" },
-	{ label: "大同區", value: "大同" },
-	{ label: "士林區", value: "士林" },
-	{ label: "萬華區", value: "萬華" },
-	{ label: "大安區", value: "大安" },
-	{ label: "信義區", value: "信義" },
-	{ label: "松山區", value: "松山" },
-	{ label: "文山區", value: "文山" },
-	{ label: "內湖區", value: "內湖" },
-	{ label: "南港區", value: "南港" },
-];
+	likedIds: Park["id"][];
+	onToggleLike: (id: Park["id"]) => void;
 
-function InputSearch({ value, onChange }: InputSearchProps) {
-	return (
-		<div className="w-full">
-			<label className="text-secondary-foreground mb-2 font-bold">
-				搜尋公園名稱
-			</label>
-			<InputGroup className="border-secondary h-11 w-full rounded-full px-3">
-				<InputGroupInput
-					className="placeholder:text-muted-foreground/50"
-					id="park-search"
-					placeholder="例如：松德公園"
-					value={value}
-					onChange={(event) => onChange(event.target.value)}
-				/>
-				<InputGroupAddon>
-					<IoSearch className="text-muted-foreground" />
-				</InputGroupAddon>
-				{value !== "" && (
-					<InputGroupAddon align="inline-end">
-						<InputGroupButton
-							type="button"
-							size="icon-sm"
-							aria-label="清除搜尋關鍵字"
-							onClick={() => onChange("")}
-							className="cursor-pointer"
-						>
-							<IoClose />
-						</InputGroupButton>
-					</InputGroupAddon>
-				)}
-			</InputGroup>
-		</div>
-	);
-}
-
-function SelectDistrict({ value, onValueChange }: SelectDistrictProps) {
-	return (
-		<Select
-			value={value}
-			onValueChange={(nextValue) => onValueChange(nextValue ?? "全部行政區")}
-		>
-			<label
-				htmlFor="district-select"
-				className="text-secondary-foreground mb-2 font-bold"
-			>
-				行政區
-			</label>
-			<SelectTrigger
-				id="district-select"
-				className="border-secondary w-full rounded-full border px-3 data-[size=default]:h-11"
-			>
-				<SelectValue placeholder="選擇行政區" />
-			</SelectTrigger>
-			<SelectContent>
-				<SelectGroup>
-					<SelectLabel>行政區</SelectLabel>
-					{districts.map((district) => (
-						<SelectItem key={district.value} value={district.value}>
-							{district.label}
-						</SelectItem>
-					))}
-				</SelectGroup>
-			</SelectContent>
-		</Select>
-	);
-}
+  reportedIds: Park["id"][];
+  
+	visitedIds: Park["id"][];
+};
 
 function getVisiblePages(
 	currentPage: number,
@@ -180,6 +82,66 @@ function getVisiblePages(
 		"...",
 		totalPages,
 	];
+}
+
+function ParkCard({
+	park,
+	isLiked,
+	onToggleLike,
+	isVisited,
+	isReported,
+}: ParkCardProps) {
+	const availableEquipment = getAvailableEquipment(park.equipment);
+
+	return (
+		<Card className="hover:bg-accent group/item relative hover:cursor-pointer">
+			<Link href={`/parks/${park.id}`}>
+				<CardHeader>
+					<CardTitle>{park.name}</CardTitle>
+					<CardDescription>
+						{park.district}區<p>{park.location}</p>
+					</CardDescription>
+				</CardHeader>
+				<CardContent className="mt-2 flex flex-wrap gap-2">
+					{/* 設施 */}
+					{availableEquipment.map((item) => (
+						<Badge key={item.name} variant="secondary">
+							{item.name} × {item.count}
+						</Badge>
+					))}
+				</CardContent>
+				<p className="text-foreground/70 visible mt-4 mr-5 flex place-items-end items-center justify-self-end text-end md:invisible md:group-hover/item:visible">
+					查看詳細資訊
+					<IoArrowForward className="transition-transform duration-200 group-hover/item:translate-x-1" />
+				</p>
+			</Link>
+			<button
+				type="button"
+				aria-label={`喜歡${park.name}`}
+				aria-pressed={isLiked}
+				onClick={onToggleLike}
+				className="text-lantern absolute top-3 right-3 grid size-10 cursor-pointer place-items-center rounded-full focus-visible:outline-2"
+			>
+				{isLiked ? <IoMdHeart size={20} /> : <IoMdHeartEmpty size={20} />}
+			</button>
+
+			{/* 標記 */}
+			<div className="absolute bottom-3 left-3 mt-2 flex flex-wrap gap-2">
+				{isVisited && (
+					<Badge className="text-accent-foreground bg-accent border-amber-400">
+						<IoCheckmarkSharp />
+						已去過
+					</Badge>
+				)}
+				{isReported && (
+					<Badge className="border-[#a4694d] bg-amber-50 text-[#a4694d]">
+						<IoFlag />
+						已回報
+					</Badge>
+				)}
+			</div>
+		</Card>
+	);
 }
 
 function PaginationSection({
@@ -259,104 +221,39 @@ function PaginationSection({
 	);
 }
 
-export function ParkCard({ park }: ParkCardProps) {
-	const availableEquipment = getAvailableEquipment(park.equipment);
-
-	return (
-		<Card className="hover:bg-accent/50 group/item hover:cursor-pointer">
-			<Link href={`/parks/${park.id}`}>
-				<CardHeader>
-					<CardTitle>
-						{park.name}
-					</CardTitle>
-					<CardDescription>
-						{park.district}區<p>{park.location}</p>
-					</CardDescription>
-				</CardHeader>
-				<CardContent className="mt-2 flex flex-wrap gap-2">
-					{/* 設施 */}
-					{availableEquipment.map((item) => (
-						<Badge key={item.name} variant="secondary">
-							{item.name} × {item.count}
-						</Badge>
-					))}
-				</CardContent>
-				<p className="text-foreground/70 visible mt-4 mr-5 flex place-items-end items-center justify-self-end text-end md:invisible md:group-hover/item:visible">
-					查看詳細資訊
-					<IoArrowForward className="transition-transform duration-200 group-hover/item:translate-x-1" />
-				</p>
-			</Link>
-		</Card>
-	);
-}
-
-export default function ParkList({ parks }: { parks: Park[] }) {
-	// 計算 filteredParks
-	const [searchQuery, setSearchQuery] = useState("");
-	const [selectedDistrict, setSelectedDistrict] = useState("全部行政區");
-
-	const filteredParks = parks.filter((park) => {
-		const matchesName = park.name.includes(searchQuery.trim());
-		const matchesDistrict =
-			selectedDistrict === "全部行政區" || park.district === selectedDistrict;
-
-		return matchesName && matchesDistrict;
-	});
-
-	//分頁狀態
-	const [currentPage, setCurrentPage] = useState(1);
-	const itemsPerPage = 9;
-
+export default function ParkList({
+	parks,
+	currentPage,
+	onPageChange,
+	onResetFilters,
+	likedIds,
+	onToggleLike,
+	reportedIds,
+	visitedIds,
+}: ParkListProps) {
 	//計算頁數 當頁資料
-	const totalPages = Math.ceil(filteredParks.length / itemsPerPage);
+	const itemsPerPage = 9;
+	const totalPages = Math.ceil(parks.length / itemsPerPage);
 	const startIndex = (currentPage - 1) * itemsPerPage;
-	const currentParks = filteredParks.slice(
-		startIndex,
-		startIndex + itemsPerPage,
-	);
+	const currentParks = parks.slice(startIndex, startIndex + itemsPerPage);
 
-	function handleResetFilters() {
-		setSearchQuery("");
-		setSelectedDistrict("全部行政區");
-		setCurrentPage(1);
-	}
-
+	//空結果畫面、卡片區和 PaginationSection
 	return (
 		<>
-			<div className="flex flex-col justify-between gap-4 rounded-xl border bg-white/20 p-4 md:flex-row md:items-end">
-				<div className="w-full md:flex-1">
-					<InputSearch
-						value={searchQuery}
-						onChange={(value) => {
-							setSearchQuery(value);
-							setCurrentPage(1);
-						}}
-					/>
-				</div>
-				<div className="w-full md:flex-1">
-					<SelectDistrict
-						value={selectedDistrict}
-						onValueChange={(value) => {
-							setSelectedDistrict(value);
-							setCurrentPage(1);
-						}}
-					/>
-				</div>
-			</div>
-			<p className="text-secondary-foreground pl-4 text-base font-bold">
-				共 {filteredParks.length} 座公園
+			<p className="text-secondary-foreground text-base font-bold">
+				共找到 {parks.length} 座公園
 			</p>
-			<div className="bg-accent-foreground/5 scrollbar-thumb-secondary -mx-1 h-120 overflow-y-auto rounded-xl p-1 md:h-[50%]">
-				{filteredParks.length === 0 ? (
+			<div className="bg-muted-foreground/10 scrollbar-thumb-secondary-foreground border-border h-120 w-full min-w-0 overflow-y-auto rounded-xl border p-1 md:h-[50%]">
+				{parks.length === 0 ? (
 					<div className="flex h-full flex-col items-center justify-center gap-2 p-4 text-center">
 						<p className="text-lg font-medium">找不到符合條件的公園</p>
 						<p className="text-muted-foreground text-sm">
-							試試其他關鍵字，或調整行政區篩選條件。
+							找不到符合條件的公園，請試試其他搜尋條件。
 						</p>
 						<Button
-							variant="outline"
-							className="border-primary hover:bg-primary/70 mt-2 cursor-pointer rounded-b-3xl p-4"
-							onClick={handleResetFilters}
+							variant="default"
+							className="border-primary hover:bg-primary-hover bg-primary mt-2 cursor-pointer rounded-b-3xl p-4 text-white hover:text-white"
+							onClick={onResetFilters}
 						>
 							清除所有篩選
 						</Button>
@@ -367,7 +264,11 @@ export default function ParkList({ parks }: { parks: Park[] }) {
 							return (
 								<ParkCard
 									park={park}
-									key={`${park.name}-${park.district}-${park.coordinates?.x}-${park.coordinates?.y}`}
+									key={park.id}
+									isLiked={likedIds.includes(park.id)}
+									onToggleLike={() => onToggleLike(park.id)}
+									isReported={reportedIds.includes(park.id)}
+									isVisited={visitedIds.includes(park.id)}
 								/>
 							);
 						})}
@@ -377,7 +278,7 @@ export default function ParkList({ parks }: { parks: Park[] }) {
 			<PaginationSection
 				currentPage={currentPage}
 				totalPages={totalPages}
-				onPageChange={setCurrentPage}
+				onPageChange={onPageChange}
 			/>
 		</>
 	);
