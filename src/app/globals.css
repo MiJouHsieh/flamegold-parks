@@ -5,6 +5,10 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --spacing-edge: max(
+    clamp(24px, 3vw, 96px),
+    calc((100vw - var(--container-max)) / 2)
+  );
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -13,6 +17,7 @@
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
@@ -38,6 +43,17 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
 
+  /* Flamegold Parks 品牌色：bg-leaf、text-heading、fill-pin 等 */
+  --color-heading: var(--heading);
+  --color-tangerine: var(--tangerine);
+  --color-leaf: var(--leaf);
+  --color-flamegold: var(--flamegold);
+  --color-lantern: var(--lantern);
+  --color-capsule: var(--capsule);
+  --color-pin: var(--pin);
+  --color-report: var(--report);
+  --color-report-foreground: var(--report-foreground);
+
   --font-sans: var(--font-sans);
   --font-mono: var(--font-mono);
   --font-serif: var(--font-serif);
@@ -62,47 +78,57 @@
   --tracking-wide: calc(var(--tracking-normal) + 0.025em);
   --tracking-wider: calc(var(--tracking-normal) + 0.05em);
   --tracking-widest: calc(var(--tracking-normal) + 0.1em);
-
-  --spacing-edge: max(
-		clamp(24px, 3vw, 96px),
-		calc((100vw - var(--container-max)) / 2)
-	);
 }
 
 :root {
   --container-max: 1640px;
-  --background: oklch(0.9817 0.0257 92.3887);
-  --foreground: oklch(0.3192 0.0102 216.7919);
-  --card: oklch(1.0000 0 0);
-  --card-foreground: oklch(0.3192 0.0102 216.7919);
-  --popover: oklch(1.0000 0 0);
-  --popover-foreground: oklch(0.3192 0.0102 216.7919);
-  --primary: oklch(0.7116 0.1812 22.8389);
-  --primary-foreground: oklch(1.0000 0 0);
-  --secondary: oklch(0.7762 0.1116 188.5363);
-  --secondary-foreground: oklch(0.3274 0.0574 185.9142);
-  --muted: oklch(0.9819 0.0181 155.8263);
-  --muted-foreground: oklch(0.5303 0.0148 221.5854);
-  --accent: oklch(0.9224 0.1427 97.7777);
-  --accent-foreground: oklch(0.3814 0.0792 99.6468);
-  --destructive: oklch(0.6786 0.2095 24.6583);
-  --destructive-foreground: oklch(1.0000 0 0);
-  --border: oklch(0.9386 0.0876 92.7354);
-  --input: oklch(1.0000 0 0);
-  --ring: oklch(0.7116 0.1812 22.8389);
-  --chart-1: oklch(0.7116 0.1812 22.8389);
-  --chart-2: oklch(0.7762 0.1116 188.5363);
-  --chart-3: oklch(0.9224 0.1427 97.7777);
-  --chart-4: oklch(0.7359 0.1411 285.6043);
-  --chart-5: oklch(0.7421 0.1672 359.5281);
-  --sidebar: oklch(0.9882 0.0151 90.2317);
-  --sidebar-foreground: oklch(0.3192 0.0102 216.7919);
-  --sidebar-primary: oklch(0.7116 0.1812 22.8389);
-  --sidebar-primary-foreground: oklch(1.0000 0 0);
-  --sidebar-accent: oklch(0.9386 0.0876 92.7354);
-  --sidebar-accent-foreground: oklch(0.3192 0.0102 216.7919);
-  --sidebar-border: oklch(0.9087 0.0650 90.8600);
-  --sidebar-ring: oklch(0.7116 0.1812 22.8389);
+
+  /* 介面色（shadcn token）*/
+  --background: oklch(0.9813 0.0175 81.3328); /* #FFF8EC 暖奶油底 */
+  --foreground: oklch(0.3060 0.0270 57.0482); /* #3A2C22 主要文字 */
+  --card: oklch(1.0000 0 0); /* #FFFFFF */
+  --card-foreground: oklch(0.3060 0.0270 57.0482); /* #3A2C22 */
+  --popover: oklch(1.0000 0 0); /* #FFFFFF */
+  --popover-foreground: oklch(0.3060 0.0270 57.0482); /* #3A2C22 */
+  --primary: oklch(0.5731 0.1541 33.4099); /* #C24E36 鮭魚紅按鈕，白字 4.8:1 */
+  --primary-foreground: oklch(1.0000 0 0); /* #FFFFFF */
+  --primary-hover: oklch(0.5128 0.1404 33.3038); /* #A8412C 按鈕 hover / active，白字 6.1:1 */
+  --secondary: oklch(0.9369 0.0283 151.9158); /* #DDF0E1 設施標籤底 */
+  --secondary-foreground: oklch(0.4770 0.0866 155.2139); /* #2E6B47 標籤字／標題綠，5.3:1 */
+  --muted: oklch(0.9558 0.0317 82.7702); /* #FBEFD9 次要區塊底 */
+  --muted-foreground: oklch(0.5227 0.0364 59.1651); /* #7A6555 地址、行政區，5.2:1 */
+  --accent: oklch(0.9409 0.0705 92.3950); /* #FCEBB6 卡片 hover、已去過標籤 */
+  --accent-foreground: oklch(0.4437 0.0851 81.7172); /* #6B4E0E 6.5:1 */
+  --destructive: oklch(0.5003 0.1821 29.5127); /* #B42318 錯誤，白字 6.6:1 */
+  --destructive-foreground: oklch(1.0000 0 0); /* #FFFFFF */
+  --border: oklch(0.8994 0.0355 81.2653); /* #EADCC4 卡片框線 */
+  --input: oklch(0.9558 0.0317 82.7702); /* #FBEFD9 輸入框框線，對白底 3.3:1 */
+  --ring: oklch(0.5731 0.1541 33.4099); /* #C24E36 focus 外框，對背景 4.5:1 */
+  --chart-1: oklch(0.7660 0.1476 61.7405); /* #F59B42 暖橘 */
+  --chart-2: oklch(0.7260 0.1072 143.2601); /* #7DB87A 葉綠 */
+  --chart-3: oklch(0.8411 0.1502 86.1768); /* #F6C343 欒黃 */
+  --chart-4: oklch(0.7438 0.1280 28.6786); /* #F28B7D 燈籠粉 */
+  --chart-5: oklch(0.5984 0.0787 42.2370); /* #A8705A 蒴果褐 */
+  --sidebar: oklch(0.9558 0.0317 82.7702); /* #FBEFD9 */
+  --sidebar-foreground: oklch(0.3060 0.0270 57.0482); /* #3A2C22 */
+  --sidebar-primary: oklch(0.5731 0.1541 33.4099); /* #C24E36 */
+  --sidebar-primary-foreground: oklch(1.0000 0 0); /* #FFFFFF */
+  --sidebar-accent: oklch(0.9409 0.0705 92.3950); /* #FCEBB6 */
+  --sidebar-accent-foreground: oklch(0.4437 0.0851 81.7172); /* #6B4E0E */
+  --sidebar-border: oklch(0.8994 0.0355 81.2653); /* #EADCC4 */
+  --sidebar-ring: oklch(0.5731 0.1541 33.4099); /* #C24E36 */
+
+  /* 四色樹品牌色 */
+  --heading: oklch(0.4352 0.0769 149.9603); /* #2F5D3A H1、區塊標題 */
+  --tangerine: oklch(0.7660 0.1476 61.7405); /* #F59B42 篩選：全部 */
+  --leaf: oklch(0.7260 0.1072 143.2601); /* #7DB87A 篩選：未去過 */
+  --flamegold: oklch(0.8411 0.1502 86.1768); /* #F6C343 篩選：已去過；選取外框 */
+  --lantern: oklch(0.7438 0.1280 28.6786); /* #F28B7D 篩選：喜歡、愛心 */
+  --capsule: oklch(0.5984 0.0787 42.2370); /* #A8705A 篩選：已回報 */
+  --pin: oklch(0.6438 0.1590 45.6272); /* #D9682B 地圖圖釘 */
+  --report: oklch(0.9237 0.0231 52.6763); /* #F3E2D8 「設施回報 N 則」標籤底 */
+  --report-foreground: oklch(0.4599 0.0727 43.2012); /* #7A4A36 5.8:1 */
+
   --font-sans: 'Quicksand', sans-serif;
   --font-serif: 'Outfit', sans-serif;
   --font-mono: 'Fira Code', monospace;
@@ -126,38 +152,52 @@
 }
 
 .dark {
-  --background: oklch(0.2284 0.0384 282.9324);
-  --foreground: oklch(0.9523 0.0224 248.0630);
-  --card: oklch(0.2543 0.0571 266.7095);
-  --card-foreground: oklch(0.9523 0.0224 248.0630);
-  --popover: oklch(0.2543 0.0571 266.7095);
-  --popover-foreground: oklch(0.9523 0.0224 248.0630);
-  --primary: oklch(0.7281 0.1678 22.5445);
-  --primary-foreground: oklch(1.0000 0 0);
-  --secondary: oklch(0.7824 0.1334 195.3820);
-  --secondary-foreground: oklch(0.2055 0.0350 198.0419);
-  --muted: oklch(0.3252 0.0884 255.1065);
-  --muted-foreground: oklch(0.8137 0.0087 236.5895);
-  --accent: oklch(0.8561 0.1681 90.8692);
-  --accent-foreground: oklch(0.2735 0.0559 87.0780);
-  --destructive: oklch(0.6689 0.2189 20.9143);
-  --destructive-foreground: oklch(1.0000 0 0);
-  --border: oklch(0.3677 0.0795 254.4922);
-  --input: oklch(0.2543 0.0571 266.7095);
-  --ring: oklch(0.7281 0.1678 22.5445);
-  --chart-1: oklch(0.7281 0.1678 22.5445);
-  --chart-2: oklch(0.7824 0.1334 195.3820);
-  --chart-3: oklch(0.8561 0.1681 90.8692);
-  --chart-4: oklch(0.7359 0.1411 285.6043);
-  --chart-5: oklch(0.6431 0.2118 355.2067);
-  --sidebar: oklch(0.2543 0.0571 266.7095);
-  --sidebar-foreground: oklch(0.9523 0.0224 248.0630);
-  --sidebar-primary: oklch(0.7281 0.1678 22.5445);
-  --sidebar-primary-foreground: oklch(1.0000 0 0);
-  --sidebar-accent: oklch(0.3252 0.0884 255.1065);
-  --sidebar-accent-foreground: oklch(0.9523 0.0224 248.0630);
-  --sidebar-border: oklch(0.3677 0.0795 254.4922);
-  --sidebar-ring: oklch(0.7281 0.1678 22.5445);
+  /* 介面色（shadcn token）*/
+  --background: oklch(0.2264 0.0135 291.8349); /* #1C1B22 夜空 */
+  --foreground: oklch(0.9425 0.0205 81.7811); /* #F3EBDD 14.4:1 */
+  --card: oklch(0.2659 0.0150 296.8167); /* #26242C */
+  --card-foreground: oklch(0.9425 0.0205 81.7811); /* #F3EBDD */
+  --popover: oklch(0.2659 0.0150 296.8167); /* #26242C */
+  --popover-foreground: oklch(0.9425 0.0205 81.7811); /* #F3EBDD */
+  --primary: oklch(0.7709 0.1316 61.8620); /* #F0A055 路燈橘 */
+  --primary-foreground: oklch(0.2264 0.0135 291.8349); /* #1C1B22 注意：深色模式按鈕是深色字，8.0:1 */
+  --primary-hover: oklch(0.8189 0.1107 65.6586); /* #F5B574 按鈕 hover / active，深字 9.6:1 */
+  --secondary: oklch(0.3127 0.0316 158.5321); /* #23362B */
+  --secondary-foreground: oklch(0.8377 0.0747 149.5212); /* #A8D8B0 8.0:1 */
+  --muted: oklch(0.3040 0.0165 300.6173); /* #302D36 */
+  --muted-foreground: oklch(0.7405 0.0264 75.1942); /* #B5A999 對卡片 6.6:1 */
+  --accent: oklch(0.3338 0.0366 85.0622); /* #3F3520 */
+  --accent-foreground: oklch(0.8808 0.0993 89.1346); /* #F2D58A 8.4:1 */
+  --destructive: oklch(0.6918 0.1388 28.1522); /* #E5776A */
+  --destructive-foreground: oklch(0.2264 0.0135 291.8349); /* #1C1B22 5.8:1 */
+  --border: oklch(0.3564 0.0178 303.6282); /* #3E3A44 */
+  --input: oklch(0.5702 0.0307 306.7539); /* #7C7386 */
+  --ring: oklch(0.7709 0.1316 61.8620); /* #F0A055 */
+  --chart-1: oklch(0.7709 0.1316 61.8620); /* #F0A055 */
+  --chart-2: oklch(0.7476 0.1006 143.6775); /* #86BE84 */
+  --chart-3: oklch(0.8061 0.1365 84.8865); /* #E8B84A */
+  --chart-4: oklch(0.7242 0.1212 28.4981); /* #E8877A */
+  --chart-5: oklch(0.7063 0.0744 49.4114); /* #C79377 */
+  --sidebar: oklch(0.2659 0.0150 296.8167); /* #26242C */
+  --sidebar-foreground: oklch(0.9425 0.0205 81.7811); /* #F3EBDD */
+  --sidebar-primary: oklch(0.7709 0.1316 61.8620); /* #F0A055 */
+  --sidebar-primary-foreground: oklch(0.2264 0.0135 291.8349); /* #1C1B22 */
+  --sidebar-accent: oklch(0.3040 0.0165 300.6173); /* #302D36 */
+  --sidebar-accent-foreground: oklch(0.9425 0.0205 81.7811); /* #F3EBDD */
+  --sidebar-border: oklch(0.3564 0.0178 303.6282); /* #3E3A44 */
+  --sidebar-ring: oklch(0.7709 0.1316 61.8620); /* #F0A055 */
+
+  /* 四色樹品牌色 */
+  --heading: oklch(0.8377 0.0747 149.5212); /* #A8D8B0 */
+  --tangerine: oklch(0.7709 0.1316 61.8620); /* #F0A055 */
+  --leaf: oklch(0.7476 0.1006 143.6775); /* #86BE84 */
+  --flamegold: oklch(0.8061 0.1365 84.8865); /* #E8B84A */
+  --lantern: oklch(0.7242 0.1212 28.4981); /* #E8877A */
+  --capsule: oklch(0.7063 0.0744 49.4114); /* #C79377 */
+  --pin: oklch(0.7071 0.1488 51.1834); /* #E8823F */
+  --report: oklch(0.3048 0.0241 39.2336); /* #3A2B26 */
+  --report-foreground: oklch(0.8017 0.0601 46.3123); /* #E0B39E 7.2:1 */
+
   --font-sans: 'Quicksand', sans-serif;
   --font-serif: 'Outfit', sans-serif;
   --font-mono: 'Fira Code', monospace;
