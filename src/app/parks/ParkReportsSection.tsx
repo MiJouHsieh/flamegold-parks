@@ -1,10 +1,12 @@
 "use client";
-import { useState } from "react";
 
+import type { SavedReport } from "@/src/lib/reportStorage";
+import { useLocalStorage } from "@/src/hooks/useLocalStorage";
 import ReportDialog from "@/src/app/parks/ReportDialog";
 import { IoIosArrowDown } from "react-icons/io";
-
-import { LuTriangleAlert } from "react-icons/lu";
+import { IoFlag } from "react-icons/io5";
+import type { Park } from "@/src/types/park";
+import type { ReportInput } from "@/src/types/report";
 
 import {
 	Card,
@@ -21,9 +23,6 @@ import {
 } from "@/components/ui/collapsible";
 import { Button } from "@/components/ui/button";
 
-import type { Park } from "@/src/types/park";
-import type { ReportInput } from "@/src/types/report";
-
 type AvailableEquipment = {
 	name: string;
 	count: number;
@@ -37,16 +36,23 @@ export default function ParkReportsSection({
 	park,
 	availableEquipment,
 }: ReportDialogProps) {
-	const [reports, setReports] = useState<(ReportInput & { id: string })[]>([]);
+	const [allReports, saveReports] =
+		useLocalStorage<SavedReport>("parks:reports");
+
+	const reports = allReports.filter((report) => report.parkId === park.id);
 
 	function handleAddReport(input: ReportInput) {
-		const newReport = { ...input, id: crypto.randomUUID() };
-		setReports((previous) => [...previous, newReport]);
+		const newReport: SavedReport = {
+			...input,
+			id: crypto.randomUUID(),
+			parkId: park.id,
+		};
+		saveReports([...allReports, newReport]);
 	}
 
 	return (
 		<>
-			<h3 className="text-xl">設施異常回報</h3>
+			<h3 className="text-xl">設施問題紀錄</h3>
 			{reports.length === 0 && (
 				<p className="text-muted-foreground text-base">目前沒有回報資料</p>
 			)}
@@ -55,11 +61,11 @@ export default function ParkReportsSection({
 					key={report.id}
 					className="data-[state=open]:bg-muted group/report rounded-md"
 				>
-					<Card className="bg-accent/80 hover:bg-accent/50 group/item mx-auto w-full max-w-3xl text-base hover:cursor-pointer">
+					<Card className="hover:bg-accent/50 group/item bg-report text-report-foreground mx-auto w-full max-w-3xl text-base hover:cursor-pointer">
 						<CardHeader>
 							<div className="flex justify-between">
 								<CardTitle className="flex place-items-start items-center gap-2 justify-self-start text-base">
-									<LuTriangleAlert />
+									<IoFlag className="text-report-foreground" />
 									{report.equipment.length > 0 &&
 										`${report.equipment.join("、")}－`}
 									民眾回報
@@ -70,26 +76,26 @@ export default function ParkReportsSection({
 										<Button
 											variant="ghost"
 											type="button"
-											className="hover:cursor-pointer"
+											className="bg-report hover:cursor-pointer"
 										/>
 									}
 								>
-									<span className="group-data-[open]/report:hidden">
+									<span className="group-data-open/report:hidden">
 										展開回報詳情
 									</span>
-									<span className="hidden group-data-[open]/report:inline">
+									<span className="hidden group-data-open/report:inline">
 										收合回報詳情
 									</span>
 									<IoIosArrowDown
 										aria-hidden="true"
-										className="transition-transform group-data-[open]/report:rotate-180"
+										className="transition-transform group-data-open/report:rotate-180"
 									/>
 								</CollapsibleTrigger>
 							</div>
 						</CardHeader>
 
 						<CardContent>
-							<CardDescription className="line-clamp-1 text-base group-data-[open]/report:hidden">
+							<CardDescription className="group-data-open]report:hidden line-clamp-1 text-base">
 								{report.description}
 							</CardDescription>
 
