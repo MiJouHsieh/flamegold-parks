@@ -8,7 +8,10 @@ export default function NotFound() {
 			<p className="text-muted-foreground">
 				您查詢的公園可能不存在，或網址有誤。請返回公園列表繼續探索。
 			</p>
-			<Link href="/parks" className="rounded-xl bg-green-900 p-4 text-white">
+			<Link
+				href="/"
+				className="bg-primary hover:bg-primary-hover rounded-xl p-4 text-white"
+			>
 				返回公園列表
 			</Link>
 		</main>

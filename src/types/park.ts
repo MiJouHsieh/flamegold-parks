@@ -26,6 +26,7 @@ export type Park = {
 		y: number;
 	} | null;
 	location: string | null;
+	mapPosition: { lat: number; lng: number } | null;
 };
 
 export type Equipment = {

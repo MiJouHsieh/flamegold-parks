@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import ParkReportsSection from "@/src/app/parks/ParkReportsSection";
 
 import ParkMap from "@/data/ParkMap";
+import VisitedCheckbox from "@/src/app/parks/VisitedCheckbox";
 
 type ParkDetailProps = {
 	params: Promise<{ id: string }>;
@@ -27,20 +28,19 @@ export default async function ParkDetailPage({ params }: ParkDetailProps) {
 	const availableEquipment = getAvailableEquipment(park.equipment);
 
 	return (
-		<main className="text-accent-foreground mx-auto flex h-full min-h-dvh w-full flex-col items-center justify-start gap-4 p-6 lg:w-[80%]">
-			<div className="border-secondary flex h-full w-full flex-col gap-4 border-2 p-0 md:p-8">
-				<Link
-					href="/parks"
-					className="flex min-w-auto items-center justify-self-start rounded-sm p-1 text-green-900"
-				>
-					<RiArrowLeftSLine />
-					返回公園列表
+		<main className="text-foreground mx-auto flex h-full min-h-dvh w-full flex-col items-center justify-start gap-4 p-6 lg:w-[80%]">
+			<div className="b flex h-full w-full flex-col gap-4 p-0 md:p-8">
+				<Link href="/">
+					<span className="bg-muted border-border active:bg-flamegold hover:bg-flamegold flex min-w-auto items-center justify-self-start rounded-sm border p-2">
+						<RiArrowLeftSLine />
+						返回公園列表
+					</span>
 				</Link>
 
-				<h1 className="text-4xl">{park.name}</h1>
-				<h3 className="text-base">{park.district}區</h3>
-				<h4 className="text-xl">
-					{park.location?.trim() || "目前沒有地址資料"}
+				<h1 className="text-heading text-4xl">{park.name}</h1>
+				<h3 className="text-muted-foreground text-base">{park.district}區</h3>
+				<h4 className="text-muted-foreground text-xl">
+					{park.location?.trim() || "目前無地址資料"}
 				</h4>
 				<hr />
 
@@ -51,32 +51,36 @@ export default async function ParkDetailPage({ params }: ParkDetailProps) {
 						<Badge
 							key={item.name}
 							variant="secondary"
-							className="flex flex-row p-5 text-base"
+							className="bg-secondary text-secondary-foreground flex flex-row p-5 text-base"
 						>
 							{item.name} × {item.count}
 						</Badge>
 					))}
 				</div>
 				<hr />
+				<h3 className="text-xl">探索紀錄</h3>
+				<VisitedCheckbox parkId={park.id} />
+				<hr />
+
 				<ParkReportsSection
 					key={park.id}
 					park={park}
 					availableEquipment={availableEquipment}
 				/>
-				{/* map */}
 			</div>
-			
+
 			{park.mapPosition ? (
 				<ParkMap
 					key={park.id}
-					name={park.name}
-					position={park.mapPosition}
+					parks={[park]}
+					center={park.mapPosition}
+					zoom={16}
 				/>
 			) : (
-				<p>目前沒有這座公園的定位資料。</p>
+				<p>目前無地理位置資料</p>
 			)}
 
-			<div className="bg-secondary-foreground/10 flex flex-col gap-4 rounded-sm p-4 text-base">
+			<div className="bg-report flex flex-col gap-4 rounded-sm p-4 text-base">
 				<p>
 					若需要市府協助報修，請撥打{" "}
 					<a
