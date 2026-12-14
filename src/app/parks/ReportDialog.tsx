@@ -112,7 +112,7 @@ export default function ReportDialog({
 				else if (step === "form") setStep("closed");
 			}}
 		>
-			<DialogTrigger className="bg-capsule hover:bg-capsule/90 w-full rounded-xl p-4 text-xl font-semibold text-white hover:cursor-pointer active:cursor-pointer md:w-90">
+			<DialogTrigger className="bg-capsule hover:bg-capsule/90 w-full rounded-xl p-4 text-xl font-semibold text-white hover:cursor-pointer active:cursor-pointer md:w-90 focus:border-flamegold border-4">
 				回報設施問題
 			</DialogTrigger>
 			<DialogContent
