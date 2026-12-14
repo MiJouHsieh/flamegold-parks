@@ -7,7 +7,7 @@ import { RiArrowLeftSLine } from "react-icons/ri";
 import { Badge } from "@/components/ui/badge";
 import ParkReportsSection from "@/src/app/parks/ParkReportsSection";
 
-import ParkMap from "@/data/ParkMap";
+import ParkMap from "@/src/app/parks/ParkMap";
 import VisitedCheckbox from "@/src/app/parks/VisitedCheckbox";
 
 type ParkDetailProps = {
