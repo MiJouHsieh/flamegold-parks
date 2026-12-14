@@ -49,7 +49,7 @@ export default function ParkFilter({
 			<div
 				role="group"
 				aria-label="篩選地圖上的公園"
-				className="flex flex-wrap justify-center gap-8"
+				className="flex flex-nowrap justify-center gap-3 sm:gap-8"
 			>
 				{filters.map(({ label, image, ring }) => (
 					<div

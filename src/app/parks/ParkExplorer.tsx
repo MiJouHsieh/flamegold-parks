@@ -30,7 +30,7 @@ import { IoGridSharp } from "react-icons/io5";
 import { HiMapPin } from "react-icons/hi2";
 import { Button } from "@/components/ui/button";
 import ParkFilter, { type ParkFilterValue } from "@/src/ParkFilter";
-import ParkMap from "@/data/ParkMap";
+import ParkMap from "@/src/app/parks/ParkMap";
 
 type InputSearchProps = {
 	value: string;
