@@ -16,6 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+	metadataBase: new URL("https://flamegold-parks-mjh.vercel.app"),
 	title: {
 		default: "Flamegold Parks｜臺北市親子公園地圖",
 		template: "%s｜Flamegold Parks",
