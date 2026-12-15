@@ -11,6 +11,7 @@ import {
 	CardDescription,
 	CardHeader,
 	CardTitle,
+	CardFooter,
 } from "@/components/ui/card";
 
 import { Badge } from "@/components/ui/badge";
@@ -45,8 +46,8 @@ type ParkListProps = {
 	likedIds: Park["id"][];
 	onToggleLike: (id: Park["id"]) => void;
 
-  reportedIds: Park["id"][];
-  
+	reportedIds: Park["id"][];
+
 	visitedIds: Park["id"][];
 };
 
@@ -95,11 +96,21 @@ function ParkCard({
 
 	return (
 		<Card className="hover:bg-accent group/item relative hover:cursor-pointer">
+			<button
+				type="button"
+				aria-label={`喜歡${park.name}`}
+				aria-pressed={isLiked}
+				onClick={onToggleLike}
+				className="text-lantern absolute top-3 right-3 z-10 grid size-10 cursor-pointer place-items-center rounded-full focus-visible:outline-2"
+			>
+				{isLiked ? <IoMdHeart size={20} /> : <IoMdHeartEmpty size={20} />}
+			</button>
 			<Link href={`/parks/${park.id}`}>
-				<CardHeader>
+				<CardHeader className="pr-14">
 					<CardTitle>{park.name}</CardTitle>
 					<CardDescription>
-						{park.district}區<p>{park.location}</p>
+						<span className="block">{park.district}區</span>
+						<span className="block">{park.location}</span>
 					</CardDescription>
 				</CardHeader>
 				<CardContent className="mt-2 flex flex-wrap gap-2">
@@ -110,36 +121,32 @@ function ParkCard({
 						</Badge>
 					))}
 				</CardContent>
-				<p className="text-foreground/70 visible mt-4 mr-5 flex place-items-end items-center justify-self-end text-end md:invisible md:group-hover/item:visible">
-					查看詳細資訊
-					<IoArrowForward className="transition-transform duration-200 group-hover/item:translate-x-1" />
-				</p>
-			</Link>
-			<button
-				type="button"
-				aria-label={`喜歡${park.name}`}
-				aria-pressed={isLiked}
-				onClick={onToggleLike}
-				className="text-lantern absolute top-3 right-3 grid size-10 cursor-pointer place-items-center rounded-full focus-visible:outline-2"
-			>
-				{isLiked ? <IoMdHeart size={20} /> : <IoMdHeartEmpty size={20} />}
-			</button>
 
-			{/* 標記 */}
-			<div className="absolute bottom-3 left-3 mt-2 flex flex-wrap gap-2">
-				{isVisited && (
-					<Badge className="text-accent-foreground bg-accent border-amber-400">
-						<IoCheckmarkSharp />
-						已去過
-					</Badge>
-				)}
-				{isReported && (
-					<Badge className="border-[#a4694d] bg-amber-50 text-[#a4694d]">
-						<IoFlag />
-						已回報
-					</Badge>
-				)}
-			</div>
+				<hr className="my-4" />
+
+				<CardFooter className="flex flex-wrap items-center gap-2">
+					<div className="flex flex-wrap gap-2">
+						{isVisited && (
+							<Badge className="text-accent-foreground bg-accent border-amber-400">
+								<IoCheckmarkSharp />
+								已去過
+							</Badge>
+						)}
+
+						{isReported && (
+							<Badge className="border-[#a4694d] bg-amber-50 text-[#a4694d]">
+								<IoFlag />
+								已回報
+							</Badge>
+						)}
+					</div>
+
+					<p className="text-foreground/70 ml-auto flex shrink-0 items-center md:invisible md:group-focus-within/item:visible md:group-hover/item:visible">
+						查看詳細資訊
+						<IoArrowForward className="transition-transform duration-200 group-hover/item:translate-x-1" />
+					</p>
+				</CardFooter>
+			</Link>
 		</Card>
 	);
 }
