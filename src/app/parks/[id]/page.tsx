@@ -46,7 +46,7 @@ export default async function ParkDetailPage({ params }: ParkDetailProps) {
 
 				{/* 設施 */}
 				<h3 className="text-xl">遊樂設施</h3>
-				<div className="flex gap-2">
+				<div className="flex flex-wrap gap-2">
 					{availableEquipment.map((item) => (
 						<Badge
 							key={item.name}
