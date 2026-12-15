@@ -33,16 +33,16 @@ type ReportDialogProps = {
 };
 
 type ReportAlertProps = {
-  title: string;
-  children: ReactNode;
-  onConfirm?: () => void;
+	title: string;
+	children: ReactNode;
+	onConfirm?: () => void;
 };
 
 function ReportAlert({ title, children, onConfirm }: ReportAlertProps) {
 	return (
-		<Alert className="w-full p-3 text-base bg-muted">
+		<Alert className="bg-muted w-full p-3 text-base max-[360px]:text-sm">
 			<AlertTitle>{title}</AlertTitle>
-			<AlertDescription className=" text-base">
+			<AlertDescription className="text-base max-[360px]:text-sm">
 				{children}
 			</AlertDescription>
 			{onConfirm && (
@@ -83,7 +83,7 @@ export default function ReportDialog({
 			checked ? [...previous, name] : previous.filter((item) => item !== name),
 		);
 	}
-	
+
 	const handleSubmit: ComponentProps<"form">["onSubmit"] = (event) => {
 		event.preventDefault();
 
@@ -99,7 +99,7 @@ export default function ReportDialog({
 			description: trimmedDescription,
 		});
 		setSelectedEquipment([]);
-		setDescription("")
+		setDescription("");
 		setAttemptedSubmit(false);
 		setStep("success");
 	};
@@ -112,25 +112,25 @@ export default function ReportDialog({
 				else if (step === "form") setStep("closed");
 			}}
 		>
-			<DialogTrigger className="bg-capsule hover:bg-capsule/90 w-full rounded-xl p-4 text-xl font-semibold text-white hover:cursor-pointer active:cursor-pointer md:w-90 focus:border-flamegold border-4">
+			<DialogTrigger className="bg-capsule hover:bg-capsule/90 focus:border-flamegold w-full rounded-xl border-4 p-4 text-xl font-semibold text-white hover:cursor-pointer active:cursor-pointer md:w-90">
 				回報設施問題
 			</DialogTrigger>
 			<DialogContent
 				showCloseButton={step === "form"}
-				className={
+				className={`max-h-[85dvh] overflow-y-auto text-base ${
 					step === "success"
 						? "text-muted-foreground gap-0 rounded-3xl border-0 bg-[#fffaf0] p-6 sm:max-w-md sm:p-8"
 						: "text-accent-foreground sm:max-w-2xl md:p-8"
-				}
+				}`}
 			>
 				{step === "success" && (
 					<>
 						<DialogHeader className="text-capsule gap-3 text-left">
-							<DialogTitle className="text-3xl font-bold tracking-tight">
+							<DialogTitle className="text-3xl font-bold tracking-tight max-[360px]:text-2xl">
 								已儲存設施問題紀錄
 							</DialogTitle>
 
-							<DialogDescription className="text-base leading-7">
+							<DialogDescription className="text-base leading-7 max-[360px]:text-sm max-[360px]:leading-6">
 								這筆回報已顯示在
 								<span className="font-semibold">{park.name}</span>的頁面上。
 								<br />
@@ -157,25 +157,21 @@ export default function ReportDialog({
 				{step === "form" && (
 					<>
 						<DialogHeader>
-							<DialogTitle className="text-3xl">設施問題回報</DialogTitle>
-							<DialogDescription className="text-base">
+							<DialogTitle className="text-3xl max-[360px]:text-2xl">
+								設施問題回報
+							</DialogTitle>
+							<DialogDescription className="text-base max-[360px]:text-sm">
 								請描述您發現的設施問題。
 							</DialogDescription>
 						</DialogHeader>
 
 						{/* 之後放入 ReportForm */}
-						<form className="space-y-2 text-xl" onSubmit={handleSubmit}>
-							<div className="flex gap-4">
-								<label htmlFor="park-name" className="font-semibold">
+						<form className="space-y-2" onSubmit={handleSubmit}>
+							<div className="flex items-start gap-2 sm:gap-4">
+								<span className="shrink-0 font-semibold whitespace-nowrap">
 									公園名稱：
-								</label>
-								<input
-									type="text"
-									value={park.name}
-									readOnly
-									className="outline-none"
-									id="park-name"
-								/>
+								</span>
+								<span className="min-w-0">{park.name}</span>
 							</div>
 							<div>
 								<h4 className="mb-2 font-semibold">受損設備：</h4>
@@ -201,11 +197,13 @@ export default function ReportDialog({
 										</div>
 									);
 								})}
-								<p>已選設備：{selectedEquipment.join("、") || "尚未選擇"}</p>
+								<p className="font-semibold">
+									已選設備：{selectedEquipment.join("、") || "尚未選擇"}
+								</p>
 							</div>
 							<div>
 								<textarea
-									className="w-full rounded-sm border border-[#c28775] p-2 placeholder:text-gray-400"
+									className="w-full rounded-sm border border-[#c28775] p-2 text-base placeholder:text-base placeholder:text-gray-400 max-[360px]:placeholder:text-sm"
 									placeholder="描述設施受損情況，例：靠近溜滑梯的黃色搖搖樂，右側把手會晃動。"
 									name="description"
 									value={description}
@@ -222,7 +220,7 @@ export default function ReportDialog({
 							<Button
 								type="submit"
 								variant="outline"
-								className="hover:bg-capsule/85 bg-capsule mt-8 h-10 cursor-pointer rounded-xl p-4 text-base font-semibold text-white hover:text-white active:cursor-pointer"
+								className="hover:bg-capsule/85 bg-capsule mt-8 h-10 cursor-pointer rounded-xl p-4 text-base font-semibold text-white hover:text-white active:cursor-pointer max-[360px]:mt-4"
 								aria-label="Submit"
 							>
 								儲存回報
