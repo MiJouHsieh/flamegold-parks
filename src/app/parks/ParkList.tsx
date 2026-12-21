@@ -95,7 +95,10 @@ function ParkCard({
 	const availableEquipment = getAvailableEquipment(park.equipment);
 
 	return (
-		<Card className="hover:bg-accent group/item relative hover:cursor-pointer">
+		<Card
+			data-cy="park-card"
+			className="hover:bg-accent group/item relative hover:cursor-pointer"
+		>
 			<button
 				type="button"
 				aria-label={`喜歡${park.name}`}
@@ -107,9 +110,11 @@ function ParkCard({
 			</button>
 			<Link href={`/parks/${park.id}`}>
 				<CardHeader className="pr-14">
-					<CardTitle>{park.name}</CardTitle>
+					<CardTitle data-cy="park-name">{park.name}</CardTitle>
 					<CardDescription>
-						<span className="block">{park.district}區</span>
+						<span data-cy="park-district" className="block">
+							{park.district}區
+						</span>
 						<span className="block">{park.location}</span>
 					</CardDescription>
 				</CardHeader>
@@ -247,13 +252,18 @@ export default function ParkList({
 	//空結果畫面、卡片區和 PaginationSection
 	return (
 		<>
-			<p className="text-secondary-foreground text-base font-bold">
+			<p
+				data-cy="park-count"
+				className="text-secondary-foreground text-base font-bold"
+			>
 				共找到 {parks.length} 座公園
 			</p>
 			<div className="bg-muted-foreground/10 scrollbar-thumb-secondary-foreground border-border h-120 w-full min-w-0 overflow-y-auto rounded-xl border p-1 md:h-[50%]">
 				{parks.length === 0 ? (
 					<div className="flex h-full flex-col items-center justify-center gap-2 p-4 text-center">
-						<p className="text-lg font-medium">找不到符合條件的公園</p>
+						<p data-cy="park-empty-state" className="text-lg font-medium">
+							找不到符合條件的公園
+						</p>
 						<p className="text-muted-foreground text-sm">
 							找不到符合條件的公園，請試試其他搜尋條件。
 						</p>

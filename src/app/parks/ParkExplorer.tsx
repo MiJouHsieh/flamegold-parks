@@ -66,6 +66,7 @@ function InputSearch({ value, onChange }: InputSearchProps) {
 			</label>
 			<InputGroup className="border-border h-11 w-full rounded-full px-3">
 				<InputGroupInput
+					data-cy="park-search-input"
 					className="placeholder:text-sub"
 					id="park-search"
 					placeholder="例如：松德公園"
@@ -112,7 +113,11 @@ function SelectDistrict({ value, onValueChange }: SelectDistrictProps) {
 				<SelectGroup>
 					<SelectLabel>行政區</SelectLabel>
 					{districts.map((district) => (
-						<SelectItem key={district.value} value={district.value}>
+						<SelectItem
+							data-cy="district-option"
+							key={district.value}
+							value={district.value}
+						>
 							{district.label}
 						</SelectItem>
 					))}
