@@ -89,6 +89,14 @@ https://flamegold-parks-mjh.vercel.app/
 - JSON — 公園資料儲存與讀取
 - localStorage — 個人探索紀錄與設施問題紀錄
 
+### 自動化測試與品質驗證
+
+- Cypress — E2E 端對端自動化測試
+- TypeScript — 測試案例撰寫
+- Chai Assertions — 預期結果與功能驗證
+- data-cy — 穩定且易於維護的測試選擇器
+- Chrome Headless — 無介面自動化測試執行
+
 ### 版本控制與部署
 
 - Git / GitHub — 版本控制與功能分支管理
@@ -168,6 +176,46 @@ https://flamegold-parks-mjh.vercel.app/
 - 儲存成功提示及表單重置。
 - 處理搜尋無結果、缺少地址、無效座標及 404 頁面，提供明確的介面回饋。
 
+### 6. E2E 自動化測試與品質驗證
+
+**問題：**
+
+公園搜尋、行政區篩選及列表呈現涉及多個元件與共用狀態。當功能擴充或程式碼重構時，可能影響既有的使用者操作流程，若僅依賴人工測試，將增加重複驗證的成本。
+
+**解決方式：**
+
+- 導入 Cypress，使用 TypeScript 撰寫 E2E 自動化測試。
+- 依照使用者操作流程設計測試案例，涵蓋正常操作及例外情境。
+- 使用 `data-cy` 建立專用測試選擇器，降低測試與 UI 樣式及介面文案的耦合。
+- 透過 Assertion 驗證搜尋結果、行政區、無結果提示及搜尋重置狀態。
+- 使用 Chrome Headless Mode 執行測試，建立可重複執行的基礎回歸測試流程。
+
+**目前測試範圍：**
+
+| 測試案例 | 驗證內容 | 結果 |
+|---|---|---|
+| 首頁載入 | 首頁標題正確顯示 | ✅ Passed |
+| 公園名稱搜尋 | 顯示符合關鍵字的公園卡片 | ✅ Passed |
+| 無搜尋結果 | 顯示提示訊息、零筆結果且無公園卡片 | ✅ Passed |
+| 清空搜尋關鍵字 | 清除輸入並恢復搜尋前的結果數量 | ✅ Passed |
+| 行政區篩選 | 驗證目前顯示的公園皆符合所選行政區 | ✅ Passed |
+
+**測試結果（2026-12-22）：**
+
+- Cypress 16.6.0
+- Chrome Headless
+- 測試案例：5
+- 通過：5
+- 失敗：0
+- 執行時間：約 2 秒
+
+透過自動化測試建立核心功能的品質驗證機制，作為後續功能擴充、程式碼重構及 AI 輔助開發的基礎。
+
+![Cypress E2E 自動化測試結果](./docs/screenshots/cypress-e2e-test-results.png)
+
+
+
+
 ## 06 本地安裝方式
 
 ### 環境需求
@@ -215,6 +263,43 @@ npm run build
 npm run start
 ```
 
+### E2E 自動化測試
+
+本專案使用 Cypress 進行 E2E 自動化測試，測試檔案位於：
+
+`cypress/e2e/park-search.cy.ts`
+
+執行測試前，請先啟動本地開發伺服器：
+
+```bash
+npm run dev
+```
+
+保持開發伺服器運作，並開啟另一個終端機執行測試。
+
+**互動式測試（Open Mode）**
+
+```bash
+npx cypress open
+```
+
+選擇 E2E Testing、Chrome 及對應測試檔案，即可透過 Cypress Test Runner 進行測試與除錯。
+
+**命令列測試（Headless Mode）**
+
+```bash
+npx cypress run --browser chrome
+```
+
+**執行指定測試檔案**
+
+```bash
+npx cypress run --browser chrome --spec cypress/e2e/park-search.cy.ts
+```
+
+目前測試以 `http://localhost:3000` 為目標環境，執行前請確認本地開發伺服器及 Chrome 瀏覽器可正常使用。
+
+
 ## 07 資料來源與專案限制
 
 ### 資料來源
@@ -238,12 +323,15 @@ npm run start
 
 ## 08 未來規劃
 
-### 未來規劃
-
 - 深色模式
 - 地圖圖釘群聚
 - 更多公園搜尋及篩選條件
-- Playwright E2E 自動化測試
+- 擴充 Cypress E2E 自動化測試
+  - 地圖與列表切換
+  - 個人探索紀錄與 localStorage 資料持久化
+  - 設施問題回報表單驗證
+- 導入 GitHub Actions，建立 CI 自動化測試流程
+- 評估導入單元測試與元件測試
 - Supabase 資料庫與會員系統
 - 跨裝置個人探索紀錄同步
 - 設施問題照片上傳
