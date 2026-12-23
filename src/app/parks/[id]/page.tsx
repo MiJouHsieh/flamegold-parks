@@ -37,7 +37,9 @@ export default async function ParkDetailPage({ params }: ParkDetailProps) {
 					</span>
 				</Link>
 
-				<h1 className="text-heading text-4xl">{park.name}</h1>
+				<h1 data-cy="park-detail-name" className="text-heading text-4xl">
+					{park.name}
+				</h1>
 				<h3 className="text-muted-foreground text-base">{park.district}區</h3>
 				<h4 className="text-muted-foreground text-xl">
 					{park.location?.trim() || "目前無地址資料"}
