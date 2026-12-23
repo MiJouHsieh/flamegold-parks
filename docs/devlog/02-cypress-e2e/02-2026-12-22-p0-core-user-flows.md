@@ -9,7 +9,7 @@
 **解決方式：**
 在 cypress.config.ts 中設定 baseUrl。
 
-![Base URL Error](../../../cypress/screenshots/p0-04-base-url-error.png/)
+![P0-04 公園詳情頁測試結果 Base URL Error](./images/2026-12-23-p0-04-base-url-error.png)
 
 #### Issue 2：AssertionError
 
@@ -19,7 +19,7 @@ main h1 選取到兩個元素，導致文字驗證失敗。
 **解決方式：**
 新增 data-cy="park-detail-name"，精準定位元素。
 
-![Selector Error](../../../cypress/screenshots/p0-04-selector-error.png)
+![P0-04 公園詳情頁測試結果 Selector Error](./images/2026-12-23-p0-04-selector-error.png)
 
 ### Final Test Result
 
@@ -27,4 +27,15 @@ main h1 選取到兩個元素，導致文字驗證失敗。
 - Tests: 1 passing
 - Duration: 910 ms
 
-![Park Detail Passed](../../../cypress/screenshots/p0-04-park-detail-passed.png)
+![P0-04 公園詳情頁測試結果 Park Detail Passed](./images/2026-12-23-p0-04-park-detail-passed.png.png)
+
+### P0-05 地圖與列表切換
+
+- 測試日期：2026-12-24
+- 測試檔案：park-view-switching.cy.ts
+- 測試案例：2
+- 通過：2
+- 失敗：0
+- 測試結果：Passed
+
+![P0-05 Map and list view switching test results](./images/2026-12-24-p0-05-park-view-switching-passed.png)
