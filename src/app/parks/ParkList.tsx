@@ -258,7 +258,10 @@ export default function ParkList({
 			>
 				共找到 {parks.length} 座公園
 			</p>
-			<div className="bg-muted-foreground/10 scrollbar-thumb-secondary-foreground border-border h-120 w-full min-w-0 overflow-y-auto rounded-xl border p-1 md:h-[50%]">
+			<div
+				data-cy="park-list"
+				className="bg-muted-foreground/10 scrollbar-thumb-secondary-foreground border-border h-120 w-full min-w-0 overflow-y-auto rounded-xl border p-1 md:h-[50%]"
+			>
 				{parks.length === 0 ? (
 					<div className="flex h-full flex-col items-center justify-center gap-2 p-4 text-center">
 						<p data-cy="park-empty-state" className="text-lg font-medium">
