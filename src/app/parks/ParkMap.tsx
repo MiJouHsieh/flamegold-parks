@@ -38,7 +38,7 @@ export default function ParkMap({
 	}
 	return (
 		<APIProvider apiKey={apiKey}>
-			<div className="h-120 w-full">
+			<div data-cy="park-map" className="h-120 w-full">
 				<Map mapId="DEMO_MAP_ID" defaultZoom={zoom} defaultCenter={center}>
 					{parks.map((park) => {
 						if (park.mapPosition === null) return null;
@@ -78,7 +78,7 @@ export default function ParkMap({
 								</div>
 								<Link
 									href={`/parks/${selectedPark.id}`}
-									className="text-primary font-normal underline underline-offset-2 text-center"
+									className="text-primary text-center font-normal underline underline-offset-2"
 								>
 									查看詳細
 								</Link>

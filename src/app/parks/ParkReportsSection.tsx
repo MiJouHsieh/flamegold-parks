@@ -61,7 +61,10 @@ export default function ParkReportsSection({
 					key={report.id}
 					className="data-[state=open]:bg-muted group/report rounded-md"
 				>
-					<Card className="hover:bg-accent/50 group/item bg-report text-report-foreground mx-auto w-full max-w-3xl text-base hover:cursor-pointer">
+					<Card
+						data-cy="park-report-card"
+						className="hover:bg-accent/50 group/item bg-report text-report-foreground mx-auto w-full max-w-3xl text-base hover:cursor-pointer"
+					>
 						<CardHeader>
 							<div className="flex justify-between">
 								<CardTitle className="flex place-items-start items-center gap-2 justify-self-start text-base">
