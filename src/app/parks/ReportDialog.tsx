@@ -112,7 +112,10 @@ export default function ReportDialog({
 				else if (step === "form") setStep("closed");
 			}}
 		>
-			<DialogTrigger className="bg-capsule hover:bg-capsule/90 focus:border-flamegold w-full rounded-xl border-4 p-4 text-xl font-semibold text-white hover:cursor-pointer active:cursor-pointer md:w-90">
+			<DialogTrigger
+				data-cy="park-report-button"
+				className="bg-capsule hover:bg-capsule/90 focus:border-flamegold w-full rounded-xl border-4 p-4 text-xl font-semibold text-white hover:cursor-pointer active:cursor-pointer md:w-90"
+			>
 				回報設施問題
 			</DialogTrigger>
 			<DialogContent
@@ -126,7 +129,10 @@ export default function ReportDialog({
 				{step === "success" && (
 					<>
 						<DialogHeader className="text-capsule gap-3 text-left">
-							<DialogTitle className="text-3xl font-bold tracking-tight max-[360px]:text-2xl">
+							<DialogTitle
+								data-cy="report-success-title"
+								className="text-3xl font-bold tracking-tight max-[360px]:text-2xl"
+							>
 								已儲存設施問題紀錄
 							</DialogTitle>
 
@@ -146,6 +152,7 @@ export default function ReportDialog({
 						</DialogHeader>
 
 						<Button
+							data-cy="report-success-confirm"
 							type="button"
 							onClick={() => setStep("closed")}
 							className="hover:bg-capsule/85 bg-capsule mt-6 min-h-11 w-full cursor-pointer rounded-full px-8 text-base font-semibold text-white sm:w-auto sm:justify-self-end"
@@ -166,7 +173,11 @@ export default function ReportDialog({
 						</DialogHeader>
 
 						{/* 之後放入 ReportForm */}
-						<form className="space-y-2" onSubmit={handleSubmit}>
+						<form
+							data-cy="report-form"
+							className="space-y-2"
+							onSubmit={handleSubmit}
+						>
 							<div className="flex items-start gap-2 sm:gap-4">
 								<span className="shrink-0 font-semibold whitespace-nowrap">
 									公園名稱：
@@ -182,6 +193,7 @@ export default function ReportDialog({
 											className="mb-5 flex items-center gap-3"
 										>
 											<input
+												data-cy="report-equipment-checkbox"
 												type="checkbox"
 												id={item.name}
 												className="h-6 w-6 rounded-full accent-[#a4694d]"
@@ -203,6 +215,7 @@ export default function ReportDialog({
 							</div>
 							<div>
 								<textarea
+									data-cy="report-description"
 									className="w-full rounded-sm border border-[#c28775] p-2 text-base placeholder:text-base placeholder:text-gray-400 max-[360px]:placeholder:text-sm"
 									placeholder="描述設施受損情況，例：靠近溜滑梯的黃色搖搖樂，右側把手會晃動。"
 									name="description"
@@ -218,6 +231,7 @@ export default function ReportDialog({
 								</ReportAlert>
 							)}
 							<Button
+								data-cy="report-submit-button"
 								type="submit"
 								variant="outline"
 								className="hover:bg-capsule/85 bg-capsule mt-8 h-10 cursor-pointer rounded-xl p-4 text-base font-semibold text-white hover:text-white active:cursor-pointer max-[360px]:mt-4"
