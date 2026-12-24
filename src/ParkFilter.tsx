@@ -62,7 +62,7 @@ export default function ParkFilter({
 							aria-pressed={activeFilter === label}
 							onClick={() => onFilterChange(label)}
 							style={{ backgroundImage: `url("${image}")` }}
-							className={`${ring} size-12 rounded-full bg-contain bg-center bg-no-repeat hover:cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 aria-pressed:ring-2 sm:size-20`}
+							className={`${ring} size-12 bg-contain bg-center bg-no-repeat hover:cursor-pointer focus-visible:outline-4 focus-visible:outline-offset-4 aria-pressed:ring-2 sm:size-20`}
 						/>
 						<span>{label}</span>
 						<span>{parksByFilter[label].length}</span>
