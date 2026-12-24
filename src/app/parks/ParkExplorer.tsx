@@ -215,23 +215,23 @@ export default function ParkExplorer({ parks }: { parks: Park[] }) {
 				<Button
 					type="button"
 					className="hover:border-primary-hover cursor-pointer p-6"
-					variant={view === "map" ? "default" : "outline"}
-					aria-pressed={view === "map"}
-					onClick={() => setView("map")}
-				>
-					<HiMapPin aria-hidden="true" />
-					地圖
-				</Button>
-
-				<Button
-					type="button"
-					className="hover:border-primary-hover cursor-pointer p-6"
 					variant={view === "list" ? "default" : "outline"}
 					aria-pressed={view === "list"}
 					onClick={() => setView("list")}
 				>
 					<IoGridSharp aria-hidden="true" />
 					列表
+				</Button>
+
+				<Button
+					type="button"
+					className="hover:border-primary-hover cursor-pointer p-6"
+					variant={view === "map" ? "default" : "outline"}
+					aria-pressed={view === "map"}
+					onClick={() => setView("map")}
+				>
+					<HiMapPin aria-hidden="true" />
+					地圖
 				</Button>
 			</div>
 
