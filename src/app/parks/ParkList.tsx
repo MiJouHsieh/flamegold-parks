@@ -121,7 +121,11 @@ function ParkCard({
 				<CardContent className="mt-2 flex flex-wrap gap-2">
 					{/* 設施 */}
 					{availableEquipment.map((item) => (
-						<Badge key={item.name} variant="secondary">
+						<Badge
+							data-cy="park-equipment-name"
+							key={item.name}
+							variant="secondary"
+						>
 							{item.name} × {item.count}
 						</Badge>
 					))}
@@ -199,6 +203,8 @@ function PaginationSection({
 							<PaginationLink
 								href="#"
 								isActive={currentPage === page}
+								data-cy={`pagination-page-${page}`}
+								aria-current={currentPage === page ? "page" : undefined}
 								onClick={(event) => {
 									event.preventDefault();
 									if (typeof page === "number") {
@@ -252,7 +258,6 @@ export default function ParkList({
 	//空結果畫面、卡片區和 PaginationSection
 	return (
 		<>
-			
 			<div
 				data-cy="park-list"
 				className="bg-muted-foreground/10 scrollbar-thumb-secondary-foreground border-border h-120 w-full min-w-0 overflow-y-auto rounded-xl border p-1 md:h-[50%]"
@@ -267,6 +272,7 @@ export default function ParkList({
 						</p>
 						<Button
 							variant="default"
+							data-cy="reset-filters"
 							className="border-primary hover:bg-primary-hover bg-primary mt-2 cursor-pointer rounded-b-3xl p-4 text-white hover:text-white"
 							onClick={onResetFilters}
 						>

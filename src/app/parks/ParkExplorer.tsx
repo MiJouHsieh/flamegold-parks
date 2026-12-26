@@ -226,6 +226,7 @@ export default function ParkExplorer({ parks }: { parks: Park[] }) {
 				<div className="flex flex-wrap justify-center gap-2">
 					<Button
 						type="button"
+						data-cy="equipment-filter-all"
 						variant={selectedEquipment === "all" ? "default" : "outline"}
 						aria-pressed={selectedEquipment === "all"}
 						onClick={() => handleEquipmentChange("all")}
@@ -235,6 +236,7 @@ export default function ParkExplorer({ parks }: { parks: Park[] }) {
 					{Object.entries(equipmentLabels).map(([key, label]) => (
 						<Button
 							key={key}
+							data-cy={`equipment-filter-${key}`}
 							type="button"
 							variant={selectedEquipment === key ? "default" : "outline"}
 							aria-pressed={selectedEquipment === key}
