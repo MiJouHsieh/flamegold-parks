@@ -252,12 +252,7 @@ export default function ParkList({
 	//空結果畫面、卡片區和 PaginationSection
 	return (
 		<>
-			<p
-				data-cy="park-count"
-				className="text-secondary-foreground text-base font-bold"
-			>
-				共找到 {parks.length} 座公園
-			</p>
+			
 			<div
 				data-cy="park-list"
 				className="bg-muted-foreground/10 scrollbar-thumb-secondary-foreground border-border h-120 w-full min-w-0 overflow-y-auto rounded-xl border p-1 md:h-[50%]"

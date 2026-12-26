@@ -25,12 +25,13 @@ import {
 
 import ParkList from "@/src/app/parks/ParkList";
 
-import type { Park } from "@/src/types/park";
+import type { Park, Equipment } from "@/src/types/park";
 import { IoGridSharp } from "react-icons/io5";
 import { HiMapPin } from "react-icons/hi2";
 import { Button } from "@/components/ui/button";
 import ParkFilter, { type ParkFilterValue } from "@/src/ParkFilter";
 import ParkMap from "@/src/app/parks/ParkMap";
+import { equipmentLabels } from "@/src/lib/getAvailableEquipment";
 
 type InputSearchProps = {
 	value: string;
@@ -41,6 +42,8 @@ type SelectDistrictProps = {
 	value: string;
 	onValueChange: (value: string) => void;
 };
+
+type EquipmentFilterValue = keyof Equipment | "all";
 
 const districts = [
 	{ label: "全部行政區", value: "全部行政區" },
@@ -131,6 +134,8 @@ export default function ParkExplorer({ parks }: { parks: Park[] }) {
 	// 計算 filteredParks
 	const [searchQuery, setSearchQuery] = useState("");
 	const [selectedDistrict, setSelectedDistrict] = useState("全部行政區");
+	const [selectedEquipment, setSelectedEquipment] =
+		useState<EquipmentFilterValue>("all");
 
 	//分頁狀態
 	const [currentPage, setCurrentPage] = useState(1);
@@ -147,9 +152,15 @@ export default function ParkExplorer({ parks }: { parks: Park[] }) {
 		const matchesName = park.name.includes(searchQuery.trim());
 		const matchesDistrict =
 			selectedDistrict === "全部行政區" || park.district === selectedDistrict;
+		const matchesEquipment =
+			selectedEquipment === "all" || park.equipment[selectedEquipment] > 0;
 
-		return matchesName && matchesDistrict;
+		return matchesName && matchesDistrict && matchesEquipment;
 	});
+	const selectedEquipmentLabel =
+		selectedEquipment === "all"
+			? "全部遊具"
+			: equipmentLabels[selectedEquipment];
 
 	//篩選邏輯
 	const parksByFilter: Record<ParkFilterValue, Park[]> = {
@@ -167,10 +178,16 @@ export default function ParkExplorer({ parks }: { parks: Park[] }) {
 		setCurrentPage(1);
 	}
 
+	function handleEquipmentChange(value: EquipmentFilterValue) {
+		setSelectedEquipment(value);
+		setCurrentPage(1);
+	}
+
 	function handleResetFilters() {
 		setSearchQuery("");
 		setSelectedDistrict("全部行政區");
 		setActiveFilter("全部");
+		setSelectedEquipment("all");
 		setCurrentPage(1);
 	}
 
@@ -185,24 +202,47 @@ export default function ParkExplorer({ parks }: { parks: Park[] }) {
 
 	return (
 		<>
-			<div className="border-border bg-card flex w-full flex-col justify-between gap-4 rounded-xl border p-4 md:flex-row md:items-end">
-				<div className="w-full md:flex-1">
-					<InputSearch
-						value={searchQuery}
-						onChange={(value) => {
-							setSearchQuery(value);
-							setCurrentPage(1);
-						}}
-					/>
+			<div className="border-border bg-card flex w-full flex-col gap-4 rounded-xl border p-4">
+				<div className="flex flex-col justify-between gap-2 md:flex-row">
+					<div className="w-full md:flex-1">
+						<InputSearch
+							value={searchQuery}
+							onChange={(value) => {
+								setSearchQuery(value);
+								setCurrentPage(1);
+							}}
+						/>
+					</div>
+					<div className="w-full md:flex-1">
+						<SelectDistrict
+							value={selectedDistrict}
+							onValueChange={(value) => {
+								setSelectedDistrict(value);
+								setCurrentPage(1);
+							}}
+						/>
+					</div>
 				</div>
-				<div className="w-full md:flex-1">
-					<SelectDistrict
-						value={selectedDistrict}
-						onValueChange={(value) => {
-							setSelectedDistrict(value);
-							setCurrentPage(1);
-						}}
-					/>
+				<div className="flex flex-wrap justify-center gap-2">
+					<Button
+						type="button"
+						variant={selectedEquipment === "all" ? "default" : "outline"}
+						aria-pressed={selectedEquipment === "all"}
+						onClick={() => handleEquipmentChange("all")}
+					>
+						全部遊具
+					</Button>
+					{Object.entries(equipmentLabels).map(([key, label]) => (
+						<Button
+							key={key}
+							type="button"
+							variant={selectedEquipment === key ? "default" : "outline"}
+							aria-pressed={selectedEquipment === key}
+							onClick={() => handleEquipmentChange(key as keyof Equipment)}
+						>
+							{label}
+						</Button>
+					))}
 				</div>
 			</div>
 
@@ -234,6 +274,13 @@ export default function ParkExplorer({ parks }: { parks: Park[] }) {
 					地圖
 				</Button>
 			</div>
+			<p>目前選擇：{selectedEquipmentLabel}</p>
+			<p
+				data-cy="park-count"
+				className="text-secondary-foreground text-base font-bold"
+			>
+				共找到 {visibleParks.length} 座公園
+			</p>
 
 			{view === "map" ? (
 				<ParkMap parks={visibleParks} zoom={12} />
