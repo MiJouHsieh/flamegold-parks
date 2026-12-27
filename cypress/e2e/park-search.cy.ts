@@ -61,10 +61,24 @@ describe("Park Search", () => {
 	it("can filter parks by district", () => {
 		cy.visit("http://localhost:3000");
 
+		// Debug：先確認 React 搜尋功能可以正常互動
+		cy.get('[data-cy="park-search-input"]').type("松德公園");
+
+		cy.get('button[aria-label="清除搜尋關鍵字"]').should("be.visible").click();
+
+		// 確認已清除搜尋條件
+		cy.get('[data-cy="park-search-input"]').should("have.value", "");
+
+		// 點擊行政區按鈕
 		cy.get("#district-select").click();
 
-		cy.contains('[data-cy="district-option"]', /^信義區$/).click();
+		// 確認下拉選單成功展開
+		cy.get("#district-select").should("have.attr", "aria-expanded", "true");
 
+		// 選擇信義區
+		cy.contains('[data-cy="district-option"]', "信義區").click();
+
+		// 驗證行政區篩選結果
 		cy.get('[data-cy="park-district"]').should(($districts) => {
 			expect($districts.length).to.be.greaterThan(0);
 

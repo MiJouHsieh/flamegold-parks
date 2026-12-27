@@ -1,6 +1,6 @@
 import type { Equipment } from "../types/park";
 
-const equipmentLabels = {
+export const equipmentLabels = {
 	combination: "組合遊具",
 	slide: "磨石滑梯",
 	swing: "鞦韆",
